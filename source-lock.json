@@ -1,0 +1,5245 @@
+{
+  "schema_version": 1,
+  "project": "OmniCore Revolution System Ω — Android 7",
+  "audit_date": "2026-12-02",
+  "repository": "mojealterego/OmniCore-Revolution-System-7.0.0_r1",
+  "branch": "main",
+  "source_sha": "ade3b4c98539b4cbf75db1153822c6475f579ba8",
+  "source_tree": "cb0c7c9254fea684f03d8c744708ab42d83be7d1",
+  "specification_baseline_sha": "4bd4cb29853dd0335dc1b04800bc5224f9232e31",
+  "specification_baseline_tree": "ae67f2124074248be5b008c8dbde833ebd552087",
+  "baseline_root_unchanged_except_agents": true,
+  "platform": {
+    "version": "7.0",
+    "sdk": 24,
+    "codename": "REL",
+    "build_id": "NRD90M",
+    "security_patch": "2016-08-05",
+    "verified_blobs": {
+      "build/core/version_defaults.mk": "5dffcaccb85178432d4385e1cefb83e75ec9c1bc",
+      "build/core/build_id.mk": "c0cf0e1468a4d0a4642952858f1e5866d0d488fb",
+      "build/envsetup.sh": "35df2d5f3e1877c0ffaa8136944b5c40d5cb59bf"
+    }
+  },
+  "upstream_manifest": {
+    "repository": "aosp-mirror/platform_manifest",
+    "tag": "android-7.0.0_r1",
+    "commit": "b299c955daf3ebd3a8d016263b5c0027d960fa0c",
+    "blob": "81297007c9f1db2f0a2ec0595e8b8e118ac99846",
+    "path": "default.xml",
+    "project_count": 519
+  },
+  "scope": "Partial exact Git tree path audit; PRESENT_TREE only means path exists. No claim of upstream per-project content equivalence or license completeness.",
+  "root_entries": [
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3925dae9c31c4523b2591ba72a6d320383563480",
+      "size": 2880
+    },
+    {
+      "path": "Android.bp",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "158258bdf146f159218e2b90f8b699c4d85b5804",
+      "size": 19
+    },
+    {
+      "path": "Makefile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c8f7952e9cc029a8cf834762ae4fcbf9d4ab746",
+      "size": 87
+    },
+    {
+      "path": "abi",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0fffe744eeb8303d2c47cc0bbfba3ff548ecdb84"
+    },
+    {
+      "path": "art",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4c693244f58ed1077104c13aa84dff93958dcfd1"
+    },
+    {
+      "path": "bionic",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "812d7b69c785636d89db0ba5cd9473a5dbda9fee"
+    },
+    {
+      "path": "bootable",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ab486012ae37d59febc6d538d46bafe178add0fc"
+    },
+    {
+      "path": "bootstrap.bash",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "acc2cbdf438f9d2141f0ae424cec1d8fc4b5d97f",
+      "size": 26
+    },
+    {
+      "path": "build",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "228d5473afc054cbb5f253fa20a01ded2747b75a"
+    },
+    {
+      "path": "cts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "33cf3f5591064accd6023123b724e461a028b47f"
+    },
+    {
+      "path": "dalvik",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "91db16bef8edae976bd9feedc1260e18d9cd65f5"
+    },
+    {
+      "path": "developers",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "581fdd0c0dd0deeebb9a34e2c09a11f98c384ec2"
+    },
+    {
+      "path": "development",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8db71074b7c3910b39d76dcbe5cb96c10722ad0a"
+    },
+    {
+      "path": "device",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fb64829c90f8d1d744a2450aa07d4155837e7996"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eb65ea39045b7f019419666707e0fc8d60978519"
+    },
+    {
+      "path": "external",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4a20dfe6870415f7262ad942d1b1876e118c14f8"
+    },
+    {
+      "path": "frameworks",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7303b44473371f46a86f13b4d5e38de2a66ff0c0"
+    },
+    {
+      "path": "hardware",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9466b2888d296662e05113677aa72d0a7abe681d"
+    },
+    {
+      "path": "libcore",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b98b01de29af23e3c85443e8ad391868f116d344"
+    },
+    {
+      "path": "libnativehelper",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dfd692c93d846def490346c709203ad0a5bccef0"
+    },
+    {
+      "path": "ndk",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f0fdbcca8a0d0325d0f3b3302c7cfedd21dea574"
+    },
+    {
+      "path": "packages",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3dd1778146fcd4474dc21dad223df62949088314"
+    },
+    {
+      "path": "pdk",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "007869c6dbf2fb51da1003caf878874fe823dd39"
+    },
+    {
+      "path": "platform_testing",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2623bf6edca65c3b540025bb9ae6d7df28219f3b"
+    },
+    {
+      "path": "prebuilts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3a5fbe181fdfea5742840a7f558612838a8493e5"
+    },
+    {
+      "path": "sdk",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5c09a3f13e6ef0f47f498621d4bfb5bf9d1d1ccf"
+    },
+    {
+      "path": "system",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e155bd22762af444e397454e6f22a6e4298ca1e3"
+    },
+    {
+      "path": "toolchain",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c9800c2a6b814c4f038111ae79d72f1caa04a1d4"
+    },
+    {
+      "path": "tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4096292a30707933b193d8f3f91df906319f9902"
+    }
+  ],
+  "parent_trees": [
+    {
+      "path": "",
+      "sha": "cb0c7c9254fea684f03d8c744708ab42d83be7d1",
+      "truncated": false,
+      "entry_count": 29
+    },
+    {
+      "path": "build",
+      "sha": "228d5473afc054cbb5f253fa20a01ded2747b75a",
+      "truncated": false,
+      "entry_count": 10
+    },
+    {
+      "path": "device",
+      "sha": "fb64829c90f8d1d744a2450aa07d4155837e7996",
+      "truncated": false,
+      "entry_count": 11
+    },
+    {
+      "path": "external",
+      "sha": "4a20dfe6870415f7262ad942d1b1876e118c14f8",
+      "truncated": false,
+      "entry_count": 235
+    },
+    {
+      "path": "frameworks",
+      "sha": "7303b44473371f46a86f13b4d5e38de2a66ff0c0",
+      "truncated": false,
+      "entry_count": 15
+    },
+    {
+      "path": "hardware",
+      "sha": "9466b2888d296662e05113677aa72d0a7abe681d",
+      "truncated": false,
+      "entry_count": 12
+    },
+    {
+      "path": "prebuilts",
+      "sha": "3a5fbe181fdfea5742840a7f558612838a8493e5",
+      "truncated": false,
+      "entry_count": 18
+    },
+    {
+      "path": "system",
+      "sha": "e155bd22762af444e397454e6f22a6e4298ca1e3",
+      "truncated": false,
+      "entry_count": 19
+    }
+  ],
+  "counts": {
+    "PRESENT_TREE": 294,
+    "UNVERIFIED_PARENT": 218,
+    "ABSENT_PATH": 7
+  },
+  "errors": [],
+  "projects": [
+    {
+      "path": "build",
+      "name": "platform/build",
+      "groups": "pdk,tradefed",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "228d5473afc054cbb5f253fa20a01ded2747b75a"
+    },
+    {
+      "path": "build/blueprint",
+      "name": "platform/build/blueprint",
+      "groups": "pdk,tradefed",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "90e3d3beedc084675bd42fb52fdcb57eead4680e"
+    },
+    {
+      "path": "build/kati",
+      "name": "platform/build/kati",
+      "groups": "pdk,tradefed",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "3a5cdd199978d24260eb1fc85c022da3d9a3c15d"
+    },
+    {
+      "path": "build/soong",
+      "name": "platform/build/soong",
+      "groups": "pdk,tradefed",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "fbb94fefd2caec08180b23e7fbe88fdd87393e56"
+    },
+    {
+      "path": "abi/cpp",
+      "name": "platform/abi/cpp",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "abi"
+    },
+    {
+      "path": "art",
+      "name": "platform/art",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "4c693244f58ed1077104c13aa84dff93958dcfd1"
+    },
+    {
+      "path": "bionic",
+      "name": "platform/bionic",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "812d7b69c785636d89db0ba5cd9473a5dbda9fee"
+    },
+    {
+      "path": "bootable/recovery",
+      "name": "platform/bootable/recovery",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "bootable"
+    },
+    {
+      "path": "cts",
+      "name": "platform/cts",
+      "groups": "cts,pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "33cf3f5591064accd6023123b724e461a028b47f"
+    },
+    {
+      "path": "dalvik",
+      "name": "platform/dalvik",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "91db16bef8edae976bd9feedc1260e18d9cd65f5"
+    },
+    {
+      "path": "developers/build",
+      "name": "platform/developers/build",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "developers"
+    },
+    {
+      "path": "developers/demos",
+      "name": "platform/developers/demos",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "developers"
+    },
+    {
+      "path": "developers/samples/android",
+      "name": "platform/developers/samples/android",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "developers"
+    },
+    {
+      "path": "development",
+      "name": "platform/development",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "8db71074b7c3910b39d76dcbe5cb96c10722ad0a"
+    },
+    {
+      "path": "device/asus/fugu",
+      "name": "device/asus/fugu",
+      "groups": "device,fugu,broadcom_pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/asus"
+    },
+    {
+      "path": "device/asus/fugu-kernel",
+      "name": "device/asus/fugu-kernel",
+      "groups": "device,fugu,broadcom_pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/asus"
+    },
+    {
+      "path": "device/common",
+      "name": "device/common",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "e1d3ffc59fab97666094c2014824f3a385b80b82"
+    },
+    {
+      "path": "device/generic/arm64",
+      "name": "device/generic/arm64",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/armv7-a-neon",
+      "name": "device/generic/armv7-a-neon",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/common",
+      "name": "device/generic/common",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/goldfish",
+      "name": "device/generic/goldfish",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/mips",
+      "name": "device/generic/mips",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/mips64",
+      "name": "device/generic/mips64",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/mini-emulator-arm64",
+      "name": "device/generic/mini-emulator-arm64",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/mini-emulator-armv7-a-neon",
+      "name": "device/generic/mini-emulator-armv7-a-neon",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/mini-emulator-mips",
+      "name": "device/generic/mini-emulator-mips",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/mini-emulator-mips64",
+      "name": "device/generic/mini-emulator-mips64",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/mini-emulator-x86",
+      "name": "device/generic/mini-emulator-x86",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/mini-emulator-x86_64",
+      "name": "device/generic/mini-emulator-x86_64",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/qemu",
+      "name": "device/generic/qemu",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/x86",
+      "name": "device/generic/x86",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/generic/x86_64",
+      "name": "device/generic/x86_64",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/generic"
+    },
+    {
+      "path": "device/google/accessory/arduino",
+      "name": "device/google/accessory/arduino",
+      "groups": "device",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/google"
+    },
+    {
+      "path": "device/google/accessory/demokit",
+      "name": "device/google/accessory/demokit",
+      "groups": "device",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/google"
+    },
+    {
+      "path": "device/google/atv",
+      "name": "device/google/atv",
+      "groups": "device,fugu,broadcom_pdk,generic_fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/google"
+    },
+    {
+      "path": "device/google/contexthub",
+      "name": "device/google/contexthub",
+      "groups": "device",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/google"
+    },
+    {
+      "path": "device/google/dragon",
+      "name": "device/google/dragon",
+      "groups": "device,dragon",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/google"
+    },
+    {
+      "path": "device/google/dragon-kernel",
+      "name": "device/google/dragon-kernel",
+      "groups": "device,dragon",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/google"
+    },
+    {
+      "path": "device/htc/flounder",
+      "name": "device/htc/flounder",
+      "groups": "device,flounder,broadcom_pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/htc"
+    },
+    {
+      "path": "device/htc/flounder-kernel",
+      "name": "device/htc/flounder-kernel",
+      "groups": "device,flounder,broadcom_pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/htc"
+    },
+    {
+      "path": "device/huawei/angler",
+      "name": "device/huawei/angler",
+      "groups": "device,angler,broadcom_pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/huawei"
+    },
+    {
+      "path": "device/huawei/angler-kernel",
+      "name": "device/huawei/angler-kernel",
+      "groups": "device,angler,broadcom_pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/huawei"
+    },
+    {
+      "path": "device/intel/edison",
+      "name": "device/intel/edison",
+      "groups": "device",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/intel"
+    },
+    {
+      "path": "device/lge/bullhead",
+      "name": "device/lge/bullhead",
+      "groups": "device,bullhead",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/lge"
+    },
+    {
+      "path": "device/lge/bullhead-kernel",
+      "name": "device/lge/bullhead-kernel",
+      "groups": "device,bullhead",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/lge"
+    },
+    {
+      "path": "device/linaro/hikey",
+      "name": "device/linaro/hikey",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/linaro"
+    },
+    {
+      "path": "device/linaro/hikey-kernel",
+      "name": "device/linaro/hikey-kernel",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/linaro"
+    },
+    {
+      "path": "device/moto/shamu",
+      "name": "device/moto/shamu",
+      "groups": "device,shamu,broadcom_pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/moto"
+    },
+    {
+      "path": "device/moto/shamu-kernel",
+      "name": "device/moto/shamu-kernel",
+      "groups": "device,shamu,broadcom_pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "device/moto"
+    },
+    {
+      "path": "device/sample",
+      "name": "device/sample",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "30652608a77447eaf6ea098c8de33d4cd5882107"
+    },
+    {
+      "path": "docs/source.android.com",
+      "name": "platform/docs/source.android.com",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "docs"
+    },
+    {
+      "path": "external/aac",
+      "name": "platform/external/aac",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "359ed01256a717b0161bfba21783634f1250471a"
+    },
+    {
+      "path": "external/adt-infra",
+      "name": "platform/external/adt-infra",
+      "groups": "adt-infra,notdefault",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": false,
+      "status": "ABSENT_PATH",
+      "parent": "external"
+    },
+    {
+      "path": "external/android-clat",
+      "name": "platform/external/android-clat",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "978c545b8072c12191f7863c986574fe518bd3f5"
+    },
+    {
+      "path": "external/androidplot",
+      "name": "platform/external/androidplot",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "6e731859118bdda4db621f5a47799045a9702eda"
+    },
+    {
+      "path": "external/ant-glob",
+      "name": "platform/external/ant-glob",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "6323a321bcbb202994227c1fa13cf30728706d0c"
+    },
+    {
+      "path": "external/antlr",
+      "name": "platform/external/antlr",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f0155144850b098aadf631894e74b5d1c6f40a08"
+    },
+    {
+      "path": "external/apache-commons-math",
+      "name": "platform/external/apache-commons-math",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "4a72c42b768c60cbec2e9ad6fad122b4d332b8d6"
+    },
+    {
+      "path": "external/apache-harmony",
+      "name": "platform/external/apache-harmony",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "b400cbcee2c0cde64cba8bbd729a1030c6bf1e50"
+    },
+    {
+      "path": "external/apache-http",
+      "name": "platform/external/apache-http",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f48e22978323328e63dad5f74689a312f854b5b9"
+    },
+    {
+      "path": "external/apache-xml",
+      "name": "platform/external/apache-xml",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "c7468ca0fa04bd408fdfe4151bc16f59358bfa7b"
+    },
+    {
+      "path": "external/archive-patcher",
+      "name": "platform/external/archive-patcher",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "ABSENT_PATH",
+      "parent": "external"
+    },
+    {
+      "path": "external/autotest",
+      "name": "platform/external/autotest",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "d13e0af6987ae64214c892a3fc0e4405e2b24b36"
+    },
+    {
+      "path": "external/avahi",
+      "name": "platform/external/avahi",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "cca033fa2e416821373064998c7d006c3e8d8c0e"
+    },
+    {
+      "path": "external/bison",
+      "name": "platform/external/bison",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "b686d90e02a0d8d64683ddce6bf33e7716007a88"
+    },
+    {
+      "path": "external/blktrace",
+      "name": "platform/external/blktrace",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "43fda239c01c88bc4f8ae0ca46fcf184239fbdec"
+    },
+    {
+      "path": "external/boringssl",
+      "name": "platform/external/boringssl",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "12bf313c3e728fd271e04d90172f555b777e06ab"
+    },
+    {
+      "path": "external/bouncycastle",
+      "name": "platform/external/bouncycastle",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "178d4cb1997922e12027d3e1810f39d958f598ff"
+    },
+    {
+      "path": "external/bsdiff",
+      "name": "platform/external/bsdiff",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "1c82ecf64ca7309e3daec7f84b5f26051bc86444"
+    },
+    {
+      "path": "external/bzip2",
+      "name": "platform/external/bzip2",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "11790a7ce66c7459763b5bd919018672209d79bc"
+    },
+    {
+      "path": "external/c-ares",
+      "name": "platform/external/c-ares",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "dc5757bb8febed1877d9b498a13708b6dd33b7c6"
+    },
+    {
+      "path": "external/caliper",
+      "name": "platform/external/caliper",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "a9fac2830f290feb51eed77efe4b9bda3a729404"
+    },
+    {
+      "path": "external/cblas",
+      "name": "platform/external/cblas",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "a2174b1ce54521f9f04488a7940b2a867b1eb49b"
+    },
+    {
+      "path": "external/ceres-solver",
+      "name": "platform/external/ceres-solver",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "7fd8b9882212c014e3b6508abf20a0ea1dc44354"
+    },
+    {
+      "path": "external/chromium-libpac",
+      "name": "platform/external/chromium-libpac",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "dab604f33b88f8f781ca2230b38dc96cea7180b5"
+    },
+    {
+      "path": "external/chromium-trace",
+      "name": "platform/external/chromium-trace",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "4b748faffe412258f7b533a22b483b664c23babe"
+    },
+    {
+      "path": "external/chromium-webview",
+      "name": "platform/external/chromium-webview",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "a4e55840fe726e0b5faba527e979dac3c12181ef"
+    },
+    {
+      "path": "external/clang",
+      "name": "platform/external/clang",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "cf4e2ccc1da390c32793b04ca22d76b13d019c38"
+    },
+    {
+      "path": "external/cmockery",
+      "name": "platform/external/cmockery",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "b3ebea8ad312e50e513f60c984cc818140611a7f"
+    },
+    {
+      "path": "external/compiler-rt",
+      "name": "platform/external/compiler-rt",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "cca584c9fcd07142aa731087965ba0b880550651"
+    },
+    {
+      "path": "external/conscrypt",
+      "name": "platform/external/conscrypt",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "83c146037c4370ec6bbe93b94a86befe5bd466cf"
+    },
+    {
+      "path": "external/crcalc",
+      "name": "platform/external/crcalc",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "28451941ca538fe7475f474b5e9715a90a70a8f1"
+    },
+    {
+      "path": "external/cros/system_api",
+      "name": "platform/external/cros/system_api",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "external/cros"
+    },
+    {
+      "path": "external/curl",
+      "name": "platform/external/curl",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "eae03d255723316b02dc65841abbd2cb89ea42bc"
+    },
+    {
+      "path": "external/dagger2",
+      "name": "platform/external/dagger2",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "d098b84bcb3f0392a9c92753fb803921f4a13fde"
+    },
+    {
+      "path": "external/dbus",
+      "name": "platform/external/dbus",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "3aad69d13ece74ff7763ce6ce545138d9fb73815"
+    },
+    {
+      "path": "external/dbus-binding-generator",
+      "name": "platform/external/dbus-binding-generator",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "eda8c8c8f1f417c4efef388e7d29319f4b0b694b"
+    },
+    {
+      "path": "external/deqp",
+      "name": "platform/external/deqp",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "a7bc32e695131797d2979fe65367d05e359489f1"
+    },
+    {
+      "path": "external/dexmaker",
+      "name": "platform/external/dexmaker",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ae413c1b86dc97a6ee0339ffd04896cc63b1b120"
+    },
+    {
+      "path": "external/dhcpcd-6.8.2",
+      "name": "platform/external/dhcpcd-6.8.2",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "bfe3f57a1744b1b978f230738727110a8405e5a2"
+    },
+    {
+      "path": "external/dlmalloc",
+      "name": "platform/external/dlmalloc",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "46e89d6303705fa14cc9863ce64916703ef97367"
+    },
+    {
+      "path": "external/dng_sdk",
+      "name": "platform/external/dng_sdk",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "51301805e65b2557b6d6e69a63438ae475d225b7"
+    },
+    {
+      "path": "external/dnsmasq",
+      "name": "platform/external/dnsmasq",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "eaa58678c94189f70735c5f48c3213a6c0a7f452"
+    },
+    {
+      "path": "external/doclava",
+      "name": "platform/external/doclava",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "aa6f250d4a08adc70a601852a7318a2bd8193ac6"
+    },
+    {
+      "path": "external/donuts",
+      "name": "platform/external/donuts",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "ABSENT_PATH",
+      "parent": "external"
+    },
+    {
+      "path": "external/drm_gralloc",
+      "name": "platform/external/drm_gralloc",
+      "groups": "drm_gralloc",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "abec645113f1aa756a3ed61ae515e807d3269760"
+    },
+    {
+      "path": "external/drm_hwcomposer",
+      "name": "platform/external/drm_hwcomposer",
+      "groups": "drm_hwcomposer",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "c184777c1dc4d26f318086c281b94031e40bc434"
+    },
+    {
+      "path": "external/droiddriver",
+      "name": "platform/external/droiddriver",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "6dd5b0c610efbfccbdc198d861363d7532495234"
+    },
+    {
+      "path": "external/e2fsprogs",
+      "name": "platform/external/e2fsprogs",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "af9314abf83f7b340abe8fe805892d56fb05cb31"
+    },
+    {
+      "path": "external/easymock",
+      "name": "platform/external/easymock",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "fbf824ae72336807c5cec880870886147fa37d05"
+    },
+    {
+      "path": "external/eclipse-basebuilder",
+      "name": "platform/external/eclipse-basebuilder",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "8ba42d5fa31f113a73bb19faa86d8ae6f6419190"
+    },
+    {
+      "path": "external/eclipse-windowbuilder",
+      "name": "platform/external/eclipse-windowbuilder",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "4e7f66e537d3f1576384203df4db0c8de2e4dab7"
+    },
+    {
+      "path": "external/eigen",
+      "name": "platform/external/eigen",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "4162e583cea9d2b90920bf96567f8d67d1f09571"
+    },
+    {
+      "path": "external/elfutils",
+      "name": "platform/external/elfutils",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f11bb1219c99008ca603375ec5ed6e7eb3983024"
+    },
+    {
+      "path": "external/emma",
+      "name": "platform/external/emma",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "464c72e8b81c7bff00f6e610eb13591ae72f45fe"
+    },
+    {
+      "path": "external/esd",
+      "name": "platform/external/esd",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "1c165714b4825234480224349a72654eef68d584"
+    },
+    {
+      "path": "external/expat",
+      "name": "platform/external/expat",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "e6de9402ec0128760379e1915c2c187bc6b27d3f"
+    },
+    {
+      "path": "external/eyes-free",
+      "name": "platform/external/eyes-free",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "e1be12b32b1ec930ff8c69844f19fbdf6c918ee3"
+    },
+    {
+      "path": "external/f2fs-tools",
+      "name": "platform/external/f2fs-tools",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "706f2b3bf3bd416c8119b0ef779b5ad824a4e2c9"
+    },
+    {
+      "path": "external/fdlibm",
+      "name": "platform/external/fdlibm",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "7bba17054b62a4b3de811be68aa2a1fae9bc1ec5"
+    },
+    {
+      "path": "external/fec",
+      "name": "platform/external/fec",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "7bede994477065ccc04642aaab6acba4bc6b4deb"
+    },
+    {
+      "path": "external/fio",
+      "name": "platform/external/fio",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "e96eee9897759e992ad3c6da36d8d926a198528e"
+    },
+    {
+      "path": "external/flac",
+      "name": "platform/external/flac",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "e7511613dd8f804dbb5c0ecb8ca011f8531ac9ed"
+    },
+    {
+      "path": "external/fonttools",
+      "name": "platform/external/fonttools",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "5ad682a6bb29ae730b4b0a8f888c57d0a11e6dc7"
+    },
+    {
+      "path": "external/freetype",
+      "name": "platform/external/freetype",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "b1978d538433d333d26b2f9f88991f1daf6f091d"
+    },
+    {
+      "path": "external/fsck_msdos",
+      "name": "platform/external/fsck_msdos",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "d09c9552b273c6f4afbed7db6ba674539bcfde66"
+    },
+    {
+      "path": "external/gemmlowp",
+      "name": "platform/external/gemmlowp",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f7f06b590367088f94cfe2b27ba9252d1361b8f3"
+    },
+    {
+      "path": "external/giflib",
+      "name": "platform/external/giflib",
+      "groups": "pdk,qcom_msm8x26",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "197e3ccff20ec1f5a3bac59c1eadbb8b3e652b6d"
+    },
+    {
+      "path": "external/glide",
+      "name": "platform/external/glide",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "be62a7ade12da45246dd64e85823fe8aef2ce2f6"
+    },
+    {
+      "path": "external/gmock",
+      "name": "platform/external/gmock",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "e56d471de89c24df292add0ec4dec9100686fc07"
+    },
+    {
+      "path": "external/google-benchmark",
+      "name": "platform/external/google-benchmark",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "c83b71dc79a08815b5d060689d83efbe4881a73a"
+    },
+    {
+      "path": "external/google-breakpad",
+      "name": "platform/external/google-breakpad",
+      "groups": "dragon",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "3da7b48b687f2bfdb584d3d9f4b81968229ce041"
+    },
+    {
+      "path": "external/google-fonts/carrois-gothic-sc",
+      "name": "platform/external/google-fonts/carrois-gothic-sc",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "external/google-fonts"
+    },
+    {
+      "path": "external/google-fonts/coming-soon",
+      "name": "platform/external/google-fonts/coming-soon",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "external/google-fonts"
+    },
+    {
+      "path": "external/google-fonts/cutive-mono",
+      "name": "platform/external/google-fonts/cutive-mono",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "external/google-fonts"
+    },
+    {
+      "path": "external/google-fonts/dancing-script",
+      "name": "platform/external/google-fonts/dancing-script",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "external/google-fonts"
+    },
+    {
+      "path": "external/google-tv-pairing-protocol",
+      "name": "platform/external/google-tv-pairing-protocol",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "8dd55317d69711c7aad2632948ca041d76007d13"
+    },
+    {
+      "path": "external/gptfdisk",
+      "name": "platform/external/gptfdisk",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "2de08c40a4d828c74f104e7ca9bb401dcda7f878"
+    },
+    {
+      "path": "external/gtest",
+      "name": "platform/external/gtest",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9ed74c027b19fe118fd2f21036d787ce6cd9c632"
+    },
+    {
+      "path": "external/guava",
+      "name": "platform/external/guava",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "34386d46684dff25177c956837634df82c35628f"
+    },
+    {
+      "path": "external/guice",
+      "name": "platform/external/guice",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "66028d6eb9bca758f5160fea81e29e9e4e0c43b9"
+    },
+    {
+      "path": "external/hamcrest",
+      "name": "platform/external/hamcrest",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "5f6d1371280e837181a7fc331abfade57f25cdc8"
+    },
+    {
+      "path": "external/harfbuzz_ng",
+      "name": "platform/external/harfbuzz_ng",
+      "groups": "pdk,qcom_msm8x26",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9e8a513169ee8f4fd304586aae21e3073a8445fa"
+    },
+    {
+      "path": "external/hyphenation-patterns",
+      "name": "platform/external/hyphenation-patterns",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "018b312be60e491625ad03c9b0ccfa79908b9a8f"
+    },
+    {
+      "path": "external/icu",
+      "name": "platform/external/icu",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "83ecc9e9eaeb38a5730bdb50fa9822e40264b709"
+    },
+    {
+      "path": "external/iproute2",
+      "name": "platform/external/iproute2",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "066b96000c93049079828ef4ba2074d97ec8e453"
+    },
+    {
+      "path": "external/ipsec-tools",
+      "name": "platform/external/ipsec-tools",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "4078d795e05679e65b22ebdd43a64b8ab89f1219"
+    },
+    {
+      "path": "external/iptables",
+      "name": "platform/external/iptables",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ad886f9ae5d89c60d42a055f8abe63038adf17b0"
+    },
+    {
+      "path": "external/iputils",
+      "name": "platform/external/iputils",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "95e6c2172b7e35bb455d2416a68f68da2a188baf"
+    },
+    {
+      "path": "external/iw",
+      "name": "platform/external/iw",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "a77543321864708ef6e5cbc3244eff64a676fca1"
+    },
+    {
+      "path": "external/jacoco",
+      "name": "platform/external/jacoco",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f216345bf4216a5d8def5dacd3407c1149173a84"
+    },
+    {
+      "path": "external/jarjar",
+      "name": "platform/external/jarjar",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "e6fc342dfef84ba98c4c3e1dcda42578ea98a494"
+    },
+    {
+      "path": "external/javasqlite",
+      "name": "platform/external/javasqlite",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "aee538e1a54bdf71faa95edf5c40973dec11057d"
+    },
+    {
+      "path": "external/javassist",
+      "name": "platform/external/javassist",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "bf940c1ee16ca46f227426cd7fcbcc4d0c541f59"
+    },
+    {
+      "path": "external/jcommander",
+      "name": "platform/external/jcommander",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "940321725e390ee079af327b95ac84e2088a9a52"
+    },
+    {
+      "path": "external/jdiff",
+      "name": "platform/external/jdiff",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f7a1cf862552cde3e02d72083790af013ab45a53"
+    },
+    {
+      "path": "external/jemalloc",
+      "name": "platform/external/jemalloc",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "1c2b6808000c1901ea8943a5938c0aef5ef8ee87"
+    },
+    {
+      "path": "external/jetty",
+      "name": "platform/external/jetty",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "3198d1ec74e727b2d40a4b1b806176d349e2da99"
+    },
+    {
+      "path": "external/jhead",
+      "name": "platform/external/jhead",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "c5ba965b855e3850cf96912eaf8851f25c19816c"
+    },
+    {
+      "path": "external/jline",
+      "name": "platform/external/jline",
+      "groups": "notdefault,tradefed",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": false,
+      "status": "ABSENT_PATH",
+      "parent": "external"
+    },
+    {
+      "path": "external/jmdns",
+      "name": "platform/external/jmdns",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "964111dbf837af8e75c271190e93f673b98184ee"
+    },
+    {
+      "path": "external/jsilver",
+      "name": "platform/external/jsilver",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "7ca44d6edf710e7d9861a4399724e699ce0697e4"
+    },
+    {
+      "path": "external/jsmn",
+      "name": "platform/external/jsmn",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "a5a0616fde6f7903870ed7092f58ce1a2856437a"
+    },
+    {
+      "path": "external/jsoncpp",
+      "name": "platform/external/jsoncpp",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "075de8c6a55328666651215d72e29e08f861963c"
+    },
+    {
+      "path": "external/jsr305",
+      "name": "platform/external/jsr305",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "235087faed576860abc37a394f10745a77d77b45"
+    },
+    {
+      "path": "external/jsr330",
+      "name": "platform/external/jsr330",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "55128c8aaa2e84952bcd4fbff1a923fd032b45bd"
+    },
+    {
+      "path": "external/junit",
+      "name": "platform/external/junit",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "fe45db3859164267f9d3c70d8911c821d2e1fef1"
+    },
+    {
+      "path": "external/kernel-headers",
+      "name": "platform/external/kernel-headers",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "17942186f3ebfb88564ab4a08e3fd74d85f93f29"
+    },
+    {
+      "path": "external/ksoap2",
+      "name": "platform/external/ksoap2",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "c57e8958efc491bc75a6a1153a8c041c724674ae"
+    },
+    {
+      "path": "external/libavc",
+      "name": "platform/external/libavc",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "78955bbf9a7d2d56cd89c1d0dba6b5ae9245856b"
+    },
+    {
+      "path": "external/libbrillo",
+      "name": "platform/external/libbrillo",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "c1c06906eceed5752ef7e3479a0752541a429d81"
+    },
+    {
+      "path": "external/libcap",
+      "name": "platform/external/libcap",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "2023442f5cda54616d038df1869bd748bd6483a0"
+    },
+    {
+      "path": "external/libcap-ng",
+      "name": "platform/external/libcap-ng",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "09cbf69cec61018515c70da4f6b755c1d274ac21"
+    },
+    {
+      "path": "external/libchrome",
+      "name": "platform/external/libchrome",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "6aa6959e570e9f9a0044a2357198896864e8fb1f"
+    },
+    {
+      "path": "external/libcxx",
+      "name": "platform/external/libcxx",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "2b83b930cf1f2a39581c0549abbd123ea12d17de"
+    },
+    {
+      "path": "external/libcxxabi",
+      "name": "platform/external/libcxxabi",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "5fa2b64459bc8bc1193d609261c9fafd41acad65"
+    },
+    {
+      "path": "external/libdivsufsort",
+      "name": "platform/external/libdivsufsort",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "830c74799049e639a1c236da10bcf119633433fd"
+    },
+    {
+      "path": "external/libdrm",
+      "name": "platform/external/libdrm",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "33f474aaf9529cc4f44551f4d54b5743869f9087"
+    },
+    {
+      "path": "external/libedit",
+      "name": "platform/external/libedit",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "8db0f1521a63c3a8ccc8a2ba8d5bb15cf4a87df7"
+    },
+    {
+      "path": "external/libdaemon",
+      "name": "platform/external/libdaemon",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "e09d1192e80e239b2a241db41a5f5bc717f314e7"
+    },
+    {
+      "path": "external/libevent",
+      "name": "platform/external/libevent",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "82defd595e5d3f1cc8c169532c9c620233ac4aec"
+    },
+    {
+      "path": "external/libexif",
+      "name": "platform/external/libexif",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "8b29abae4dcb2621283256160eee6c93bd3a2784"
+    },
+    {
+      "path": "external/libgsm",
+      "name": "platform/external/libgsm",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9cbbae61afeb163364f5060cfc243ab6f25904e6"
+    },
+    {
+      "path": "external/libhevc",
+      "name": "platform/external/libhevc",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "27eb92cc87798891538859a4b0178c2e68571353"
+    },
+    {
+      "path": "external/libjpeg-turbo",
+      "name": "platform/external/libjpeg-turbo",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "169f354721f669e9ad7413a40b50c4c08a1ea290"
+    },
+    {
+      "path": "external/liblzf",
+      "name": "platform/external/liblzf",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ceba949d9c0cda7a67b75e1e73cd001f6991ff41"
+    },
+    {
+      "path": "external/libmicrohttpd",
+      "name": "platform/external/libmicrohttpd",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f4870aa1e3cef0f3e60477bc7dad546cef101409"
+    },
+    {
+      "path": "external/libmpeg2",
+      "name": "platform/external/libmpeg2",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "e076be2aca12972193cf3d6754cc5f2c6b67ace6"
+    },
+    {
+      "path": "external/libmtp",
+      "name": "platform/external/libmtp",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "59a2289d9a43e7ca62d5324916894765e3ef8953"
+    },
+    {
+      "path": "external/libnfc-nci",
+      "name": "platform/external/libnfc-nci",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ed1d93625f20057ad584b76b02d2e7c73d623f90"
+    },
+    {
+      "path": "external/libnfc-nxp",
+      "name": "platform/external/libnfc-nxp",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "73bd0df055f4df9914c0612a29ecc59433a1a4e2"
+    },
+    {
+      "path": "external/libnl",
+      "name": "platform/external/libnl",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "5003a8760349b573e8c7c96188482e1feabed8e1"
+    },
+    {
+      "path": "external/libogg",
+      "name": "platform/external/libogg",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9478961e65572d0bde179bdb8027012c3a6345cf"
+    },
+    {
+      "path": "external/libopus",
+      "name": "platform/external/libopus",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "54ae4e661b822ca66411ed1a8ce74928016c58c8"
+    },
+    {
+      "path": "external/libpcap",
+      "name": "platform/external/libpcap",
+      "groups": "pdk,pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "64a44aaf6d7dec3e0cbc8934bcb326d6892e1ace"
+    },
+    {
+      "path": "external/libphonenumber",
+      "name": "platform/external/libphonenumber",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9f78a87f1e2e181eeed37062143a96999b7c6ea0"
+    },
+    {
+      "path": "external/libpng",
+      "name": "platform/external/libpng",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "72a66a8c7be517be7d8cee9cd4d6b75a1565fdb5"
+    },
+    {
+      "path": "external/libselinux",
+      "name": "platform/external/libselinux",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ecb380e43037933a68413362fc19f5460c16a900"
+    },
+    {
+      "path": "external/libunwind",
+      "name": "platform/external/libunwind",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "d4434dc8f79f9c3eb893286889de856ee2a56293"
+    },
+    {
+      "path": "external/libunwind_llvm",
+      "name": "platform/external/libunwind_llvm",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "3a6f4c469f8f9f9044b0afe2e08956c79aefe175"
+    },
+    {
+      "path": "external/libusb",
+      "name": "platform/external/libusb",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "0fb6ab3a67ab9110f66a9b56e9e5ba81b6681256"
+    },
+    {
+      "path": "external/libusb-compat",
+      "name": "platform/external/libusb-compat",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "e9c84440778369fa50fccb07f159368589288d1e"
+    },
+    {
+      "path": "external/libutf",
+      "name": "platform/external/libutf",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ace878b61ed7c13038a6b58c73c087e46e1f3710"
+    },
+    {
+      "path": "external/libvncserver",
+      "name": "platform/external/libvncserver",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "8f9a2fc544791f78eacea6f6b910617f0688fe4d"
+    },
+    {
+      "path": "external/libvorbis",
+      "name": "platform/external/libvorbis",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "1a546145abe3013925d652a61eb2bbd6a9622321"
+    },
+    {
+      "path": "external/libvpx",
+      "name": "platform/external/libvpx",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "71bb956baff618ad89053b617fbb7ae4abd65c2d"
+    },
+    {
+      "path": "external/libvterm",
+      "name": "platform/external/libvterm",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ceb6f00eed769828f816834ebb7899551a9a15bd"
+    },
+    {
+      "path": "external/libweave",
+      "name": "platform/external/libweave",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "367e44b264d77a952caa14041ca9eb6a5ab3e467"
+    },
+    {
+      "path": "external/libxml2",
+      "name": "platform/external/libxml2",
+      "groups": "pdk-cw-fs,pdk-fs,libxml2",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "aeb223930b447a67242eca1986149908c8443d11"
+    },
+    {
+      "path": "external/libyuv",
+      "name": "platform/external/libyuv",
+      "groups": "libyuv,pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "5734dc81363847d09216d23b473c10890ee398c0"
+    },
+    {
+      "path": "external/littlemock",
+      "name": "platform/external/littlemock",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "7e9f3eb700d8ed61381e658fdf68dfcfd2a0f2a6"
+    },
+    {
+      "path": "external/lld",
+      "name": "platform/external/lld",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "ABSENT_PATH",
+      "parent": "external"
+    },
+    {
+      "path": "external/llvm",
+      "name": "platform/external/llvm",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "fa077e25a3bcd212afdf404f9671bd23d0b5bad0"
+    },
+    {
+      "path": "external/ltrace",
+      "name": "platform/external/ltrace",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "821225dd7da2cb73a1f1b05b26590ed48c0be0f3"
+    },
+    {
+      "path": "external/lz4",
+      "name": "platform/external/lz4",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "1f99049b6e2294497ccb1c85752508a4692160a7"
+    },
+    {
+      "path": "external/lzma",
+      "name": "platform/external/lzma",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "6e2ec1b24af578bedbeadd13665b331c9467b1be"
+    },
+    {
+      "path": "external/markdown",
+      "name": "platform/external/markdown",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9736319367861c8167dd4bab3f9f4bef3eaac3ec"
+    },
+    {
+      "path": "external/mdnsresponder",
+      "name": "platform/external/mdnsresponder",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "5e95ce8c7c8c2d30474d55c3100e08bf8fa5d0d9"
+    },
+    {
+      "path": "external/mesa3d",
+      "name": "platform/external/mesa3d",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "7904844d2f30344c2876c40c4f934125b0223d29"
+    },
+    {
+      "path": "external/messageformat",
+      "name": "platform/external/messageformat",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "05240f43081e9e58080f35ad2f7f157a6315003b"
+    },
+    {
+      "path": "external/minijail",
+      "name": "platform/external/minijail",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "fac8e36778fddfc4c7ab223947884a4a746718c6"
+    },
+    {
+      "path": "external/mksh",
+      "name": "platform/external/mksh",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "e3963fe270bfdcebde4a60507c95ae519f25626f"
+    },
+    {
+      "path": "external/mmc-utils",
+      "name": "platform/external/mmc-utils",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "4c10a43eedd306872a5dd005a5b08e92d4c852b5"
+    },
+    {
+      "path": "external/mockftpserver",
+      "name": "platform/external/mockftpserver",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "08111b4ef6d0553454f891bfea533c61bab76433"
+    },
+    {
+      "path": "external/mockito",
+      "name": "platform/external/mockito",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "8cfb910a18fd59c1682ea7582395139675426de9"
+    },
+    {
+      "path": "external/mockwebserver",
+      "name": "platform/external/mockwebserver",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "29bef7c7ee1b4f302dc86d26dabcf37776987c22"
+    },
+    {
+      "path": "external/modp_b64",
+      "name": "platform/external/modp_b64",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "27352320019ef6544dd52244e67464f93fd149ca"
+    },
+    {
+      "path": "external/mp4parser",
+      "name": "platform/external/mp4parser",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "5ae121626c9b0ba372b899ab29acbd7fbd4502b3"
+    },
+    {
+      "path": "external/mtpd",
+      "name": "platform/external/mtpd",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "e1d8a9ec3b4853d40ba319020619640ddf6d82bd"
+    },
+    {
+      "path": "external/nanohttpd",
+      "name": "platform/external/nanohttpd",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "8a6597ee52cdd555aa35aedf078aa29c476bc0f5"
+    },
+    {
+      "path": "external/nanopb-c",
+      "name": "platform/external/nanopb-c",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "911a507ef90a620d2101b774fa18fe8f13b7f3b8"
+    },
+    {
+      "path": "external/naver-fonts",
+      "name": "platform/external/naver-fonts",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "4225d4705d8e4fae3e4c6edb38d3367b6ec99481"
+    },
+    {
+      "path": "external/netcat",
+      "name": "platform/external/netcat",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "0cb9df9e5e9f0d8b912bdb4d78e0dadcb5ac37b8"
+    },
+    {
+      "path": "external/netperf",
+      "name": "platform/external/netperf",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "8424bfe40876100deaedefea93dd39e13c1eef9b"
+    },
+    {
+      "path": "external/neven",
+      "name": "platform/external/neven",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "6877c5fbacda4e9ad40f0d2fe19f8593903d7490"
+    },
+    {
+      "path": "external/nfacct",
+      "name": "platform/external/nfacct",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "a5eda11df764403bd1162e423ecebbc732da7d67"
+    },
+    {
+      "path": "external/nist-pkits",
+      "name": "platform/external/nist-pkits",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "6639c071565d79322deed60a5c56399c0b908bb9"
+    },
+    {
+      "path": "external/nist-sip",
+      "name": "platform/external/nist-sip",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "88452f49ea8936170c9f965dee3ceb8f9c35271a"
+    },
+    {
+      "path": "external/noto-fonts",
+      "name": "platform/external/noto-fonts",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "db48d9c2f3bfc3cb3b82f9e94b8a4c8fc3db9c61"
+    },
+    {
+      "path": "external/oauth",
+      "name": "platform/external/oauth",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "931b2ac1853cfde1cbd2a8a9a5d295183a3b29ca"
+    },
+    {
+      "path": "external/objenesis",
+      "name": "platform/external/objenesis",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ea9cca07166841689af057da4922895a8f0d9300"
+    },
+    {
+      "path": "external/okhttp",
+      "name": "platform/external/okhttp",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ffb7efd54c800aca65133bc158031c3b1c98ef97"
+    },
+    {
+      "path": "external/opencv",
+      "name": "platform/external/opencv",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "677a13f74089b22624c8f599d38e1a7140433fd7"
+    },
+    {
+      "path": "external/opencv3",
+      "name": "platform/external/opencv3",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "62d183529760993f3620a90af7bb7092dca230be"
+    },
+    {
+      "path": "external/owasp/sanitizer",
+      "name": "platform/external/owasp/sanitizer",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "external/owasp"
+    },
+    {
+      "path": "external/parameter-framework",
+      "name": "platform/external/parameter-framework",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "c522ebee7a9d65e4dc2d0a4ebe0ddb51db471049"
+    },
+    {
+      "path": "external/pcre",
+      "name": "platform/external/pcre",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "7d845fe3c7a3d59021fbddddd927105c73b4c2c5"
+    },
+    {
+      "path": "external/pdfium",
+      "name": "platform/external/pdfium",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "a1696fc12a455407a8dd583a8da1c02a3ec18861"
+    },
+    {
+      "path": "external/piex",
+      "name": "platform/external/piex",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "800b0582f6280d733f14ff084d81c7cb32202ee4"
+    },
+    {
+      "path": "external/ppp",
+      "name": "platform/external/ppp",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "1a326b52c179774921611a48d2cd59ffb23acb3e"
+    },
+    {
+      "path": "external/proguard",
+      "name": "platform/external/proguard",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "44ceeeffba947365b6f65a0710fc3f94ae28105e"
+    },
+    {
+      "path": "external/protobuf",
+      "name": "platform/external/protobuf",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "1fa84e5ee04be148759e0f0a58689435cccc0a15"
+    },
+    {
+      "path": "external/regex-re2",
+      "name": "platform/external/regex-re2",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9dcd959f239011d8279c63da869be0f0cb66152e"
+    },
+    {
+      "path": "external/replicaisland",
+      "name": "platform/external/replicaisland",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "cdbe757336984609083494d3aa4664a1c353b863"
+    },
+    {
+      "path": "external/rmi4utils",
+      "name": "platform/external/rmi4utils",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "47a4f210c7d99ff7d88c3a8032911a92a3969343"
+    },
+    {
+      "path": "external/robolectric",
+      "name": "platform/external/robolectric",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "fff4e1c3728aefb24441ef9c6177c29ea3aacd78"
+    },
+    {
+      "path": "external/roboto-fonts",
+      "name": "platform/external/roboto-fonts",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "236a0c3fb4d6d1ed388642bb239cddc12722c267"
+    },
+    {
+      "path": "external/rootdev",
+      "name": "platform/external/rootdev",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "3b6d7e78bd8d53aeaf12825a24bf27fe8d962d32"
+    },
+    {
+      "path": "external/safe-iop",
+      "name": "platform/external/safe-iop",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "d9d882bdc7e9cdb0907e3dca8e6498d387044213"
+    },
+    {
+      "path": "external/scrypt",
+      "name": "platform/external/scrypt",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9b260c835d9b9fd7e3a37c69464850469874523f"
+    },
+    {
+      "path": "external/selinux",
+      "name": "platform/external/selinux",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "5c5a46c73cf3a379277a6bd0ab95e4495640425c"
+    },
+    {
+      "path": "external/shflags",
+      "name": "platform/external/shflags",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "6e0be1b6dd63becfa92e639100cbef14a68ab17e"
+    },
+    {
+      "path": "external/sfntly",
+      "name": "platform/external/sfntly",
+      "groups": "pdk,qcom_msm8x26",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "305ba6f055c2a2698f76124e7785f529666e6749"
+    },
+    {
+      "path": "external/skia",
+      "name": "platform/external/skia",
+      "groups": "pdk,qcom_msm8x26",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "79d6735079c9f70a6757bba7d48167b00471c701"
+    },
+    {
+      "path": "external/sl4a",
+      "name": "platform/external/sl4a",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9986e49a3f2bc9d3bb983c65f5ea5687bb9aa389"
+    },
+    {
+      "path": "external/slf4j",
+      "name": "platform/external/slf4j",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "2fd23f024befd2eeaa2e3e7bf9406bf0b2325321"
+    },
+    {
+      "path": "external/smali",
+      "name": "platform/external/smali",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "5cc3b2750480465588e03fdc61f24faa2e02afd3"
+    },
+    {
+      "path": "external/snakeyaml",
+      "name": "platform/external/snakeyaml",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ed95cc84ef7224b920e52fb98555a75e280c03a0"
+    },
+    {
+      "path": "external/sonic",
+      "name": "platform/external/sonic",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "faab6628ef07fe2b5b242601afd42aa4ee401c34"
+    },
+    {
+      "path": "external/sonivox",
+      "name": "platform/external/sonivox",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "7ad7565d811ace7ed36d9f37cdc629a9fb8a4842"
+    },
+    {
+      "path": "external/speex",
+      "name": "platform/external/speex",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "aba4c29b0430595c2d57bc3b8d2618ce8adaff9e"
+    },
+    {
+      "path": "external/sqlite",
+      "name": "platform/external/sqlite",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9466d065d17932b6cd378246b44b1446545fd2ca"
+    },
+    {
+      "path": "external/squashfs-tools",
+      "name": "platform/external/squashfs-tools",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "53feb7976fa7ad97799d0a15c78c9d98c941fc41"
+    },
+    {
+      "path": "external/srtp",
+      "name": "platform/external/srtp",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "848d48ed90bf7fd5c9dbbcb2c9cef5ed7f11b115"
+    },
+    {
+      "path": "external/strace",
+      "name": "platform/external/strace",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "7ce4d34c9912d32a8fc2866a0015f80a78ba715e"
+    },
+    {
+      "path": "external/svox",
+      "name": "platform/external/svox",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "cb8892d4fbfafc35a27be672fe8f295d1d48012d"
+    },
+    {
+      "path": "external/tagsoup",
+      "name": "platform/external/tagsoup",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "badf56910ec79d7664e9807bc33fa1816f81d796"
+    },
+    {
+      "path": "external/testng",
+      "name": "platform/external/testng",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "30f127b129acffdc130923c54025d527c9deefc8"
+    },
+    {
+      "path": "external/tcpdump",
+      "name": "platform/external/tcpdump",
+      "groups": "pdk,pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ad1edbd4b0f10336d3cb27334bb1ebd21d9dba5f"
+    },
+    {
+      "path": "external/timezonepicker-support",
+      "name": "platform/external/timezonepicker-support",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f55ae01dbc1bfb9038581e75cbe4b87ca673704a"
+    },
+    {
+      "path": "external/tinyalsa",
+      "name": "platform/external/tinyalsa",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "5adc36674bbf361f895269e3ff535b5a56d2cba7"
+    },
+    {
+      "path": "external/tinycompress",
+      "name": "platform/external/tinycompress",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9b84d153eb0cbabc8e18fd7b981dc27ff302d4ec"
+    },
+    {
+      "path": "external/tinyxml",
+      "name": "platform/external/tinyxml",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "b87ed20a9adb41ba346178e8feb9c8624e8d12b5"
+    },
+    {
+      "path": "external/tinyxml2",
+      "name": "platform/external/tinyxml2",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "2b13e952b54f8519985bc151821a6826518fa0f1"
+    },
+    {
+      "path": "external/tlsdate",
+      "name": "platform/external/tlsdate",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "bb94966a9515421353a25864d52ce0d7bdf0856e"
+    },
+    {
+      "path": "external/toybox",
+      "name": "platform/external/toybox",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "2e6ecf3a596b08ecc16086bf84ae20e7b9fb4fc3"
+    },
+    {
+      "path": "external/tpm2",
+      "name": "platform/external/tpm2",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "d4be96342093c93a1ce848330c692ae0759e6c51"
+    },
+    {
+      "path": "external/tremolo",
+      "name": "platform/external/tremolo",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "6b412ebc4d6dae5ee0f6ff52859138c9f0cda06d"
+    },
+    {
+      "path": "external/unicode",
+      "name": "platform/external/unicode",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "904ff4e0057674efd922775e9efaf90881061ed6"
+    },
+    {
+      "path": "external/v8",
+      "name": "platform/external/v8",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "821028880480d52b764e846492c4435e36a1807b"
+    },
+    {
+      "path": "external/valgrind",
+      "name": "platform/external/valgrind",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "1519a54afeeaa1eaf6efd655231073adec804bc5"
+    },
+    {
+      "path": "external/vboot_reference",
+      "name": "platform/external/vboot_reference",
+      "groups": "vboot",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "64e004bf55b07c37255d672740fad10d073126fc"
+    },
+    {
+      "path": "external/vixl",
+      "name": "platform/external/vixl",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "0e4d086d08bba72afa198ec4b3b453afcb04541b"
+    },
+    {
+      "path": "external/vogar",
+      "name": "platform/external/vogar",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "b71dda417799eb48bcf8164aea649b70556152ce"
+    },
+    {
+      "path": "external/vulkan-validation-layers",
+      "name": "platform/external/vulkan-validation-layers",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "582e8bea0f3aaa4598e7f2a00ec5d3898b529e34"
+    },
+    {
+      "path": "external/webp",
+      "name": "platform/external/webp",
+      "groups": "pdk,qcom_msm8x26",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "7aaf60aecdbdc735345adc5ce3b27dfb1d97d646"
+    },
+    {
+      "path": "external/webrtc",
+      "name": "platform/external/webrtc",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "db36fc90cdc4f405522c774a94549a349c6de737"
+    },
+    {
+      "path": "external/wpa_supplicant_8",
+      "name": "platform/external/wpa_supplicant_8",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "cd8003964335a955c48ef77582edd7b1bad79a9e"
+    },
+    {
+      "path": "external/xmlrpcpp",
+      "name": "platform/external/xmlrpcpp",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "39c4f8186dbc39c46e28ed9cb4d4d691d73a0bc9"
+    },
+    {
+      "path": "external/xmlwriter",
+      "name": "platform/external/xmlwriter",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "b7396d54d500e1f6fc4e8ce1e24cf4694ba24a2e"
+    },
+    {
+      "path": "external/xmp_toolkit",
+      "name": "platform/external/xmp_toolkit",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "475c8310586f6db88a807ff0f3307411505e1872"
+    },
+    {
+      "path": "external/zlib",
+      "name": "platform/external/zlib",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "16d01da39f5aad5f403c97653c71cfc292b8fae1"
+    },
+    {
+      "path": "external/zopfli",
+      "name": "platform/external/zopfli",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "de4e68336882af432f2bb0e1e52b0a52c737e208"
+    },
+    {
+      "path": "external/zxing",
+      "name": "platform/external/zxing",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "0147b6ae15507a2d715b1f92eae3deb4b971bf7f"
+    },
+    {
+      "path": "frameworks/av",
+      "name": "platform/frameworks/av",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "1d44804ee68a0fb6023b562a29085b8c6554aefd"
+    },
+    {
+      "path": "frameworks/base",
+      "name": "platform/frameworks/base",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "8357d3078b39b72da2c4e99c2da974cd6b2bcae0"
+    },
+    {
+      "path": "frameworks/compile/libbcc",
+      "name": "platform/frameworks/compile/libbcc",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/compile"
+    },
+    {
+      "path": "frameworks/compile/mclinker",
+      "name": "platform/frameworks/compile/mclinker",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/compile"
+    },
+    {
+      "path": "frameworks/compile/slang",
+      "name": "platform/frameworks/compile/slang",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/compile"
+    },
+    {
+      "path": "frameworks/ex",
+      "name": "platform/frameworks/ex",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "d0554a86ca1a0437257d61327998f6b6dacdb067"
+    },
+    {
+      "path": "frameworks/minikin",
+      "name": "platform/frameworks/minikin",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "83100501579fcb63a6cbcb18c7c6dfe856d85a69"
+    },
+    {
+      "path": "frameworks/ml",
+      "name": "platform/frameworks/ml",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "080757c86444306b1e1935d671b0775fbabdd9fe"
+    },
+    {
+      "path": "frameworks/multidex",
+      "name": "platform/frameworks/multidex",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "fdfe02803ceebfd76b11852283099e8ab70e76b4"
+    },
+    {
+      "path": "frameworks/native",
+      "name": "platform/frameworks/native",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ea6d02b78aa92a4f176ef02beb86419f60228e20"
+    },
+    {
+      "path": "frameworks/opt/bitmap",
+      "name": "platform/frameworks/opt/bitmap",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/bluetooth",
+      "name": "platform/frameworks/opt/bluetooth",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/calendar",
+      "name": "platform/frameworks/opt/calendar",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/chips",
+      "name": "platform/frameworks/opt/chips",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/colorpicker",
+      "name": "platform/frameworks/opt/colorpicker",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/datetimepicker",
+      "name": "platform/frameworks/opt/datetimepicker",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/emoji",
+      "name": "platform/frameworks/opt/emoji",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/inputconnectioncommon",
+      "name": "platform/frameworks/opt/inputconnectioncommon",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/inputmethodcommon",
+      "name": "platform/frameworks/opt/inputmethodcommon",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/net/ethernet",
+      "name": "platform/frameworks/opt/net/ethernet",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/net/ims",
+      "name": "platform/frameworks/opt/net/ims",
+      "groups": "frameworks_ims,pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/net/voip",
+      "name": "platform/frameworks/opt/net/voip",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/net/wifi",
+      "name": "platform/frameworks/opt/net/wifi",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/photoviewer",
+      "name": "platform/frameworks/opt/photoviewer",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/setupwizard",
+      "name": "platform/frameworks/opt/setupwizard",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/telephony",
+      "name": "platform/frameworks/opt/telephony",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/timezonepicker",
+      "name": "platform/frameworks/opt/timezonepicker",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/opt/vcard",
+      "name": "platform/frameworks/opt/vcard",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "frameworks/opt"
+    },
+    {
+      "path": "frameworks/rs",
+      "name": "platform/frameworks/rs",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "36d8f632058bc158f48b4e148bcf41c177802d1b"
+    },
+    {
+      "path": "frameworks/support",
+      "name": "platform/frameworks/support",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "832a0b1c96733c66e00a3027fb0c18729f2de228"
+    },
+    {
+      "path": "frameworks/data-binding",
+      "name": "platform/frameworks/data-binding",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "53a18ffd4bc55127888f459cd612f973316c9690"
+    },
+    {
+      "path": "frameworks/volley",
+      "name": "platform/frameworks/volley",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "97efd50605c539ba13e7a040bcd0058504165eed"
+    },
+    {
+      "path": "frameworks/webview",
+      "name": "platform/frameworks/webview",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "c5fb7b7dc687cd3447f3db2afe220ebee982fc69"
+    },
+    {
+      "path": "frameworks/wilhelm",
+      "name": "platform/frameworks/wilhelm",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "69a6e6be1fdd5e465c2af5163a43ac090216465e"
+    },
+    {
+      "path": "hardware/akm",
+      "name": "platform/hardware/akm",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "96f14fc0103254a6627c2b2cb2925e5e36972a87"
+    },
+    {
+      "path": "hardware/broadcom/libbt",
+      "name": "platform/hardware/broadcom/libbt",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/broadcom"
+    },
+    {
+      "path": "hardware/broadcom/wlan",
+      "name": "platform/hardware/broadcom/wlan",
+      "groups": "pdk,broadcom_wlan",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/broadcom"
+    },
+    {
+      "path": "hardware/bsp/intel",
+      "name": "platform/hardware/bsp/intel",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/bsp"
+    },
+    {
+      "path": "hardware/google/apf",
+      "name": "platform/hardware/google/apf",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/google"
+    },
+    {
+      "path": "hardware/intel/audio_media",
+      "name": "platform/hardware/intel/audio_media",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/bootstub",
+      "name": "platform/hardware/intel/bootstub",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/common/bd_prov",
+      "name": "platform/hardware/intel/common/bd_prov",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/common/libmix",
+      "name": "platform/hardware/intel/common/libmix",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/common/libstagefrighthw",
+      "name": "platform/hardware/intel/common/libstagefrighthw",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/common/libva",
+      "name": "platform/hardware/intel/common/libva",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/common/libwsbm",
+      "name": "platform/hardware/intel/common/libwsbm",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/common/omx-components",
+      "name": "platform/hardware/intel/common/omx-components",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/common/utils",
+      "name": "platform/hardware/intel/common/utils",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/common/wrs_omxil_core",
+      "name": "platform/hardware/intel/common/wrs_omxil_core",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/img/hwcomposer",
+      "name": "platform/hardware/intel/img/hwcomposer",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/img/psb_headers",
+      "name": "platform/hardware/intel/img/psb_headers",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/img/psb_video",
+      "name": "platform/hardware/intel/img/psb_video",
+      "groups": "intel",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/intel/sensors",
+      "name": "platform/hardware/intel/sensors",
+      "groups": "intel_sensors",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/intel"
+    },
+    {
+      "path": "hardware/invensense",
+      "name": "platform/hardware/invensense",
+      "groups": "invensense",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "765fb353c11f69cce9107a78c4ce4dce49c76258"
+    },
+    {
+      "path": "hardware/libhardware",
+      "name": "platform/hardware/libhardware",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f012248de0ac2b9caae70e0731b990b4aae1bdae"
+    },
+    {
+      "path": "hardware/libhardware_legacy",
+      "name": "platform/hardware/libhardware_legacy",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9883fc766e8ea05c6a58efc20a6db767c7d6397a"
+    },
+    {
+      "path": "hardware/marvell/bt",
+      "name": "platform/hardware/marvell/bt",
+      "groups": "marvell_bt",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/marvell"
+    },
+    {
+      "path": "hardware/qcom/audio",
+      "name": "platform/hardware/qcom/audio",
+      "groups": "qcom,qcom_audio",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/bootctrl",
+      "name": "platform/hardware/qcom/bootctrl",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/bt",
+      "name": "platform/hardware/qcom/bt",
+      "groups": "qcom",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/camera",
+      "name": "platform/hardware/qcom/camera",
+      "groups": "qcom",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/display",
+      "name": "platform/hardware/qcom/display",
+      "groups": "pdk,qcom,qcom_display",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/gps",
+      "name": "platform/hardware/qcom/gps",
+      "groups": "qcom,qcom_gps",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/keymaster",
+      "name": "platform/hardware/qcom/keymaster",
+      "groups": "qcom,qcom_keymaster",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/media",
+      "name": "platform/hardware/qcom/media",
+      "groups": "qcom",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/msm8960",
+      "name": "platform/hardware/qcom/msm8960",
+      "groups": "qcom_msm8960",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/msm8994",
+      "name": "platform/hardware/qcom/msm8994",
+      "groups": "qcom_msm8994",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/msm8996",
+      "name": "platform/hardware/qcom/msm8996",
+      "groups": "qcom_msm8996",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/msm8x26",
+      "name": "platform/hardware/qcom/msm8x26",
+      "groups": "qcom_msm8x26",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/msm8x27",
+      "name": "platform/hardware/qcom/msm8x27",
+      "groups": "qcom_msm8x27",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/msm8x84",
+      "name": "platform/hardware/qcom/msm8x84",
+      "groups": "qcom_msm8x84",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/power",
+      "name": "platform/hardware/qcom/power",
+      "groups": "qcom",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/qcom/wlan",
+      "name": "platform/hardware/qcom/wlan",
+      "groups": "qcom_wlan",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/qcom"
+    },
+    {
+      "path": "hardware/ril",
+      "name": "platform/hardware/ril",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "ce8bb36176b9fafb906856c0055e88aada3abf37"
+    },
+    {
+      "path": "hardware/ti/omap3",
+      "name": "platform/hardware/ti/omap3",
+      "groups": "omap3",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/ti"
+    },
+    {
+      "path": "hardware/ti/omap4-aah",
+      "name": "platform/hardware/ti/omap4-aah",
+      "groups": "omap4-aah",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/ti"
+    },
+    {
+      "path": "hardware/ti/omap4xxx",
+      "name": "platform/hardware/ti/omap4xxx",
+      "groups": "omap4",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "hardware/ti"
+    },
+    {
+      "path": "libcore",
+      "name": "platform/libcore",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "b98b01de29af23e3c85443e8ad391868f116d344"
+    },
+    {
+      "path": "libnativehelper",
+      "name": "platform/libnativehelper",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "dfd692c93d846def490346c709203ad0a5bccef0"
+    },
+    {
+      "path": "ndk",
+      "name": "platform/ndk",
+      "groups": "generic_fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f0fdbcca8a0d0325d0f3b3302c7cfedd21dea574"
+    },
+    {
+      "path": "packages/apps/BasicSmsReceiver",
+      "name": "platform/packages/apps/BasicSmsReceiver",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Bluetooth",
+      "name": "platform/packages/apps/Bluetooth",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Browser2",
+      "name": "platform/packages/apps/Browser2",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Calculator",
+      "name": "platform/packages/apps/Calculator",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Calendar",
+      "name": "platform/packages/apps/Calendar",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Camera2",
+      "name": "platform/packages/apps/Camera2",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/CarrierConfig",
+      "name": "platform/packages/apps/CarrierConfig",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/CellBroadcastReceiver",
+      "name": "platform/packages/apps/CellBroadcastReceiver",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/CertInstaller",
+      "name": "platform/packages/apps/CertInstaller",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Contacts",
+      "name": "platform/packages/apps/Contacts",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/ContactsCommon",
+      "name": "platform/packages/apps/ContactsCommon",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/DeskClock",
+      "name": "platform/packages/apps/DeskClock",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/DevCamera",
+      "name": "platform/packages/apps/DevCamera",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Dialer",
+      "name": "platform/packages/apps/Dialer",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Email",
+      "name": "platform/packages/apps/Email",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/EmergencyInfo",
+      "name": "platform/packages/apps/EmergencyInfo",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/ExactCalculator",
+      "name": "platform/packages/apps/ExactCalculator",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Gallery",
+      "name": "platform/packages/apps/Gallery",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Gallery2",
+      "name": "platform/packages/apps/Gallery2",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/HTMLViewer",
+      "name": "platform/packages/apps/HTMLViewer",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/KeyChain",
+      "name": "platform/packages/apps/KeyChain",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Launcher2",
+      "name": "platform/packages/apps/Launcher2",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Launcher3",
+      "name": "platform/packages/apps/Launcher3",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/LegacyCamera",
+      "name": "platform/packages/apps/LegacyCamera",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/ManagedProvisioning",
+      "name": "platform/packages/apps/ManagedProvisioning",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Messaging",
+      "name": "platform/packages/apps/Messaging",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Music",
+      "name": "platform/packages/apps/Music",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/MusicFX",
+      "name": "platform/packages/apps/MusicFX",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Nfc",
+      "name": "platform/packages/apps/Nfc",
+      "groups": "apps_nfc,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/OneTimeInitializer",
+      "name": "platform/packages/apps/OneTimeInitializer",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/PackageInstaller",
+      "name": "platform/packages/apps/PackageInstaller",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Phone",
+      "name": "platform/packages/apps/Phone",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/PhoneCommon",
+      "name": "platform/packages/apps/PhoneCommon",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Protips",
+      "name": "platform/packages/apps/Protips",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Provision",
+      "name": "platform/packages/apps/Provision",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/QuickSearchBox",
+      "name": "platform/packages/apps/QuickSearchBox",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Settings",
+      "name": "platform/packages/apps/Settings",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/SoundRecorder",
+      "name": "platform/packages/apps/SoundRecorder",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/SpareParts",
+      "name": "platform/packages/apps/SpareParts",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/SpeechRecorder",
+      "name": "platform/packages/apps/SpeechRecorder",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Stk",
+      "name": "platform/packages/apps/Stk",
+      "groups": "apps_stk,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Tag",
+      "name": "platform/packages/apps/Tag",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Terminal",
+      "name": "platform/packages/apps/Terminal",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/Test/connectivity",
+      "name": "platform/packages/apps/Test/connectivity",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/TvSettings",
+      "name": "platform/packages/apps/TvSettings",
+      "groups": "generic_fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/TV",
+      "name": "platform/packages/apps/TV",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/apps/UnifiedEmail",
+      "name": "platform/packages/apps/UnifiedEmail",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/experimental",
+      "name": "platform/packages/experimental",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/inputmethods/LatinIME",
+      "name": "platform/packages/inputmethods/LatinIME",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/inputmethods/OpenWnn",
+      "name": "platform/packages/inputmethods/OpenWnn",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/providers/ApplicationsProvider",
+      "name": "platform/packages/providers/ApplicationsProvider",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/providers/BlockedNumberProvider",
+      "name": "platform/packages/providers/BlockedNumberProvider",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/providers/BookmarkProvider",
+      "name": "platform/packages/providers/BookmarkProvider",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/providers/CalendarProvider",
+      "name": "platform/packages/providers/CalendarProvider",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/providers/CallLogProvider",
+      "name": "platform/packages/providers/CallLogProvider",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/providers/ContactsProvider",
+      "name": "platform/packages/providers/ContactsProvider",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/providers/DownloadProvider",
+      "name": "platform/packages/providers/DownloadProvider",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/providers/MediaProvider",
+      "name": "platform/packages/providers/MediaProvider",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/providers/PartnerBookmarksProvider",
+      "name": "platform/packages/providers/PartnerBookmarksProvider",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/providers/TelephonyProvider",
+      "name": "platform/packages/providers/TelephonyProvider",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/providers/TvProvider",
+      "name": "platform/packages/providers/TvProvider",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/providers/UserDictionaryProvider",
+      "name": "platform/packages/providers/UserDictionaryProvider",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/screensavers/Basic",
+      "name": "platform/packages/screensavers/Basic",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/screensavers/PhotoTable",
+      "name": "platform/packages/screensavers/PhotoTable",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/screensavers/WebView",
+      "name": "platform/packages/screensavers/WebView",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/services/Car",
+      "name": "platform/packages/services/Car",
+      "groups": "adp8064,pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/services/Mms",
+      "name": "platform/packages/services/Mms",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/services/Telecomm",
+      "name": "platform/packages/services/Telecomm",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/services/Telephony",
+      "name": "platform/packages/services/Telephony",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "packages/wallpapers/LivePicker",
+      "name": "platform/packages/wallpapers/LivePicker",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "packages"
+    },
+    {
+      "path": "pdk",
+      "name": "platform/pdk",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "007869c6dbf2fb51da1003caf878874fe823dd39"
+    },
+    {
+      "path": "platform_testing",
+      "name": "platform/platform_testing",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "2623bf6edca65c3b540025bb9ae6d7df28219f3b"
+    },
+    {
+      "path": "prebuilts/android-emulator",
+      "name": "platform/prebuilts/android-emulator",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "4995641ae54c6b336f409f1f795f88b76d38cee4"
+    },
+    {
+      "path": "prebuilts/clang/darwin-x86/host/3.6",
+      "name": "platform/prebuilts/clang/darwin-x86/host/3.6",
+      "groups": "pdk,darwin",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/clang"
+    },
+    {
+      "path": "prebuilts/clang/linux-x86/host/3.6",
+      "name": "platform/prebuilts/clang/linux-x86/host/3.6",
+      "groups": "pdk,linux",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/clang"
+    },
+    {
+      "path": "prebuilts/clang/host/darwin-x86",
+      "name": "platform/prebuilts/clang/host/darwin-x86",
+      "groups": "pdk,darwin",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/clang"
+    },
+    {
+      "path": "prebuilts/clang/host/linux-x86",
+      "name": "platform/prebuilts/clang/host/linux-x86",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/clang"
+    },
+    {
+      "path": "prebuilts/deqp",
+      "name": "platform/prebuilts/deqp",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "5136898a50bbb66797975b4bd0396f248d4c7a03"
+    },
+    {
+      "path": "prebuilts/devtools",
+      "name": "platform/prebuilts/devtools",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "67b774bb2ceb43c124fc41410b18fde90f5ef4b0"
+    },
+    {
+      "path": "prebuilts/eclipse",
+      "name": "platform/prebuilts/eclipse",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "9ce5ec3f874b15c5eea0341e923600aaf16c4076"
+    },
+    {
+      "path": "prebuilts/eclipse-build-deps",
+      "name": "platform/prebuilts/eclipse-build-deps",
+      "groups": "notdefault,eclipse",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": false,
+      "status": "ABSENT_PATH",
+      "parent": "prebuilts"
+    },
+    {
+      "path": "prebuilts/gcc/darwin-x86/aarch64/aarch64-linux-android-4.9",
+      "name": "platform/prebuilts/gcc/darwin-x86/aarch64/aarch64-linux-android-4.9",
+      "groups": "pdk,darwin,arm",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gcc"
+    },
+    {
+      "path": "prebuilts/gcc/darwin-x86/arm/arm-linux-androideabi-4.9",
+      "name": "platform/prebuilts/gcc/darwin-x86/arm/arm-linux-androideabi-4.9",
+      "groups": "pdk,darwin,arm",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gcc"
+    },
+    {
+      "path": "prebuilts/gcc/darwin-x86/host/i686-apple-darwin-4.2.1",
+      "name": "platform/prebuilts/gcc/darwin-x86/host/i686-apple-darwin-4.2.1",
+      "groups": "pdk,darwin",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gcc"
+    },
+    {
+      "path": "prebuilts/gcc/darwin-x86/mips/mips64el-linux-android-4.9",
+      "name": "platform/prebuilts/gcc/darwin-x86/mips/mips64el-linux-android-4.9",
+      "groups": "pdk,darwin,mips",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gcc"
+    },
+    {
+      "path": "prebuilts/gcc/darwin-x86/x86/x86_64-linux-android-4.9",
+      "name": "platform/prebuilts/gcc/darwin-x86/x86/x86_64-linux-android-4.9",
+      "groups": "pdk,darwin,x86",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gcc"
+    },
+    {
+      "path": "prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9",
+      "name": "platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9",
+      "groups": "pdk,linux,arm",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gcc"
+    },
+    {
+      "path": "prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9",
+      "name": "platform/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9",
+      "groups": "pdk,linux,arm",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gcc"
+    },
+    {
+      "path": "prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.11-4.8",
+      "name": "platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.11-4.8",
+      "groups": "pdk,linux",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gcc"
+    },
+    {
+      "path": "prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8",
+      "name": "platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8",
+      "groups": "pdk,linux",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gcc"
+    },
+    {
+      "path": "prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8",
+      "name": "platform/prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8",
+      "groups": "pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gcc"
+    },
+    {
+      "path": "prebuilts/gcc/linux-x86/mips/mips64el-linux-android-4.9",
+      "name": "platform/prebuilts/gcc/linux-x86/mips/mips64el-linux-android-4.9",
+      "groups": "pdk,linux,mips",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gcc"
+    },
+    {
+      "path": "prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9",
+      "name": "platform/prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9",
+      "groups": "pdk,linux,x86",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gcc"
+    },
+    {
+      "path": "prebuilts/gdb/darwin-x86",
+      "name": "platform/prebuilts/gdb/darwin-x86",
+      "groups": "darwin",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gdb"
+    },
+    {
+      "path": "prebuilts/gdb/linux-x86",
+      "name": "platform/prebuilts/gdb/linux-x86",
+      "groups": "linux",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/gdb"
+    },
+    {
+      "path": "prebuilts/go/darwin-x86",
+      "name": "platform/prebuilts/go/darwin-x86",
+      "groups": "darwin,tradefed",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/go"
+    },
+    {
+      "path": "prebuilts/go/linux-x86",
+      "name": "platform/prebuilts/go/linux-x86",
+      "groups": "linux,tradefed",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/go"
+    },
+    {
+      "path": "prebuilts/gradle-plugin",
+      "name": "platform/prebuilts/gradle-plugin",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "825e2d0d96fc08fbbfb34d4515472e47f8292032"
+    },
+    {
+      "path": "prebuilts/libs/libedit",
+      "name": "platform/prebuilts/libs/libedit",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/libs"
+    },
+    {
+      "path": "prebuilts/maven_repo/android",
+      "name": "platform/prebuilts/maven_repo/android",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/maven_repo"
+    },
+    {
+      "path": "prebuilts/misc",
+      "name": "platform/prebuilts/misc",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "0f7aeee89b2288f30505b7efff83a0ceb0125264"
+    },
+    {
+      "path": "prebuilts/ndk",
+      "name": "platform/prebuilts/ndk",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "78f56641e004992170230fed206d0266c269ab04"
+    },
+    {
+      "path": "prebuilts/ninja/darwin-x86",
+      "name": "platform/prebuilts/ninja/darwin-x86",
+      "groups": "darwin,pdk,tradefed",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/ninja"
+    },
+    {
+      "path": "prebuilts/ninja/linux-x86",
+      "name": "platform/prebuilts/ninja/linux-x86",
+      "groups": "linux,pdk,tradefed",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/ninja"
+    },
+    {
+      "path": "prebuilts/python/darwin-x86/2.7.5",
+      "name": "platform/prebuilts/python/darwin-x86/2.7.5",
+      "groups": "darwin,pdk,pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/python"
+    },
+    {
+      "path": "prebuilts/python/linux-x86/2.7.5",
+      "name": "platform/prebuilts/python/linux-x86/2.7.5",
+      "groups": "linux,pdk,pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "prebuilts/python"
+    },
+    {
+      "path": "prebuilts/qemu-kernel",
+      "name": "platform/prebuilts/qemu-kernel",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f08d68b3f73537991d2a6b6e234d8c4d30a8cf6e"
+    },
+    {
+      "path": "prebuilts/sdk",
+      "name": "platform/prebuilts/sdk",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "086de65941df3dcbd6cb7d1345574de24d9cafae"
+    },
+    {
+      "path": "prebuilts/tools",
+      "name": "platform/prebuilts/tools",
+      "groups": "pdk,tools",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "4935795ac73fa6b3bcbc826f61984284b55710ef"
+    },
+    {
+      "path": "sdk",
+      "name": "platform/sdk",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "5c09a3f13e6ef0f47f498621d4bfb5bf9d1d1ccf"
+    },
+    {
+      "path": "system/bt",
+      "name": "platform/system/bt",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "0b6cf1d8da82164a13b146c872273a663925040c"
+    },
+    {
+      "path": "system/ca-certificates",
+      "name": "platform/system/ca-certificates",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "56f563dc22dc8aad3b2ba6bc0ed09290f62513b9"
+    },
+    {
+      "path": "system/connectivity/apmanager",
+      "name": "platform/system/connectivity/apmanager",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "system/connectivity"
+    },
+    {
+      "path": "system/connectivity/dhcp_client",
+      "name": "platform/system/connectivity/dhcp_client",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "system/connectivity"
+    },
+    {
+      "path": "system/connectivity/shill",
+      "name": "platform/system/connectivity/shill",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "system/connectivity"
+    },
+    {
+      "path": "system/core",
+      "name": "platform/system/core",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f073e8e934d17a4f953937b3df72f8ecb7f726ed"
+    },
+    {
+      "path": "system/extras",
+      "name": "platform/system/extras",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "b3ff9876fd63f36cdd110224d70772a8cff1164e"
+    },
+    {
+      "path": "system/firewalld",
+      "name": "platform/system/firewalld",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "abf1bd1bfe6e26da5a7b812c905104aae4c4345a"
+    },
+    {
+      "path": "system/gatekeeper",
+      "name": "platform/system/gatekeeper",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "70615e59cb7491ed4c3f5af7025858924021e402"
+    },
+    {
+      "path": "system/keymaster",
+      "name": "platform/system/keymaster",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "4ac4be5608c264bdf79276acdc26a206c0c413f6"
+    },
+    {
+      "path": "system/media",
+      "name": "platform/system/media",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "40dc870430e4fc35e429468ffb60beb8d28f966d"
+    },
+    {
+      "path": "system/nativepower",
+      "name": "platform/system/nativepower",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "0eec4c3613475b25eec6a64a074a7af64cbb23b8"
+    },
+    {
+      "path": "system/netd",
+      "name": "platform/system/netd",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "886f85e47740239e296788e83a37d765b5e59a99"
+    },
+    {
+      "path": "system/nvram",
+      "name": "platform/system/nvram",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "ABSENT_PATH",
+      "parent": "system"
+    },
+    {
+      "path": "system/security",
+      "name": "platform/system/security",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "daf9dd3ae2acf43cc8d87e48c41c41ab76b6a6bd"
+    },
+    {
+      "path": "system/sepolicy",
+      "name": "platform/system/sepolicy",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "63c09fe13acd6c1742e1ddb4d93e8a631361a133"
+    },
+    {
+      "path": "system/tools/aidl",
+      "name": "platform/system/tools/aidl",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "system/tools"
+    },
+    {
+      "path": "system/tpm",
+      "name": "platform/system/tpm",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "7fb579ffcb399b285209f10ba698bdd496d18bb0"
+    },
+    {
+      "path": "system/update_engine",
+      "name": "platform/system/update_engine",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "186aa873c983845dfc45009e8c8714334586db0b"
+    },
+    {
+      "path": "system/vold",
+      "name": "platform/system/vold",
+      "groups": "pdk",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "f3435d429a30caa16912268f3526cec7f1ba65ac"
+    },
+    {
+      "path": "system/weaved",
+      "name": "platform/system/weaved",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "13808eb0f797371777679137f2d565a65528e3d5"
+    },
+    {
+      "path": "system/webservd",
+      "name": "platform/system/webservd",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "PRESENT_TREE",
+      "mode": "040000",
+      "sha": "a982dc3f5979f70c3d92c52af99977dbff107437"
+    },
+    {
+      "path": "toolchain/binutils",
+      "name": "toolchain/binutils",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "toolchain"
+    },
+    {
+      "path": "tools/adt/idea",
+      "name": "platform/tools/adt/idea",
+      "groups": "notdefault,tools",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": false,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "tools"
+    },
+    {
+      "path": "tools/base",
+      "name": "platform/tools/base",
+      "groups": "notdefault,tools",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": false,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "tools"
+    },
+    {
+      "path": "tools/build",
+      "name": "platform/tools/build",
+      "groups": "notdefault,tools",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": false,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "tools"
+    },
+    {
+      "path": "tools/external/fat32lib",
+      "name": "platform/tools/external/fat32lib",
+      "groups": "tools",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "tools"
+    },
+    {
+      "path": "tools/external/gradle",
+      "name": "platform/tools/external/gradle",
+      "groups": "tools",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "tools"
+    },
+    {
+      "path": "tools/idea",
+      "name": "platform/tools/idea",
+      "groups": "notdefault,tools",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": false,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "tools"
+    },
+    {
+      "path": "tools/loganalysis",
+      "name": "platform/tools/loganalysis",
+      "groups": "notdefault,tradefed",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": false,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "tools"
+    },
+    {
+      "path": "tools/motodev",
+      "name": "platform/tools/motodev",
+      "groups": "notdefault,motodev",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": false,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "tools"
+    },
+    {
+      "path": "tools/studio/cloud",
+      "name": "platform/tools/studio/cloud",
+      "groups": "notdefault,tools",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": false,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "tools"
+    },
+    {
+      "path": "tools/swt",
+      "name": "platform/tools/swt",
+      "groups": "notdefault,tools",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": false,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "tools"
+    },
+    {
+      "path": "tools/test/connectivity",
+      "name": "platform/tools/test/connectivity",
+      "groups": "",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": true,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "tools"
+    },
+    {
+      "path": "tools/tradefederation",
+      "name": "platform/tools/tradefederation",
+      "groups": "notdefault,tradefed",
+      "revision": "refs/tags/android-7.0.0_r1",
+      "default_group": false,
+      "status": "UNVERIFIED_PARENT",
+      "parent": "tools"
+    }
+  ],
+  "unverified": [
+    "Remaining parent trees",
+    "Upstream per-project resolved commits and blob/mode diffs",
+    "Recursive symlink targets and executable modes",
+    "Large objects and prebuilt binary provenance",
+    "Complete license inventory",
+    "Physical device kernel/BSP compatibility"
+  ],
+  "acceptance": "F0_OPEN"
+}
