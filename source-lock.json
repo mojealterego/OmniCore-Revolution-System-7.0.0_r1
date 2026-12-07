@@ -1253,7 +1253,12 @@
       "revision": "refs/tags/android-7.0.0_r1",
       "default_group": true,
       "status": "ABSENT_PATH",
-      "parent": "external"
+      "parent": "external",
+      "upstream_tag_classification": "EMPTY_TREE",
+      "upstream_tag": "android-7.0.0_r1",
+      "upstream_commit": "005389fb31a67841b5de42f0d25fbfab843e208c",
+      "upstream_tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "upstream_evidence_url": "https://android.googlesource.com/platform/external/donuts/+/android-7.0.0_r1/"
     },
     {
       "path": "external/drm_gralloc",
@@ -2325,7 +2330,12 @@
       "revision": "refs/tags/android-7.0.0_r1",
       "default_group": true,
       "status": "ABSENT_PATH",
-      "parent": "external"
+      "parent": "external",
+      "upstream_tag_classification": "EMPTY_TREE",
+      "upstream_tag": "android-7.0.0_r1",
+      "upstream_commit": "26c9bb3b51a7ac4bc45f73d532a03cfd9982043a",
+      "upstream_tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "upstream_evidence_url": "https://android.googlesource.com/platform/external/lld/+/android-7.0.0_r1/"
     },
     {
       "path": "external/llvm",
@@ -3425,7 +3435,12 @@
       "default_group": true,
       "status": "ABSENT_PATH",
       "parent": "frameworks/opt",
-      "audit_result": "confirmed_absent_in_source_tree"
+      "audit_result": "confirmed_absent_in_source_tree",
+      "upstream_tag_classification": "EMPTY_TREE",
+      "upstream_tag": "android-7.0.0_r1",
+      "upstream_commit": "92eede13edbf22b501edb9aeb92366f91eab9781",
+      "upstream_tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "upstream_evidence_url": "https://android.googlesource.com/platform/frameworks/opt/emoji/+/android-7.0.0_r1/"
     },
     {
       "path": "frameworks/opt/inputconnectioncommon",
@@ -3435,7 +3450,12 @@
       "default_group": true,
       "status": "ABSENT_PATH",
       "parent": "frameworks/opt",
-      "audit_result": "confirmed_absent_in_source_tree"
+      "audit_result": "confirmed_absent_in_source_tree",
+      "upstream_tag_classification": "EMPTY_TREE",
+      "upstream_tag": "android-7.0.0_r1",
+      "upstream_commit": "3baece9b20fa480da46d860acd7320fd9eee3386",
+      "upstream_tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "upstream_evidence_url": "https://android.googlesource.com/platform/frameworks/opt/inputconnectioncommon/+/android-7.0.0_r1/"
     },
     {
       "path": "frameworks/opt/inputmethodcommon",
@@ -3691,7 +3711,12 @@
       "default_group": true,
       "status": "ABSENT_PATH",
       "parent": "hardware/intel",
-      "audit_result": "confirmed_absent_in_source_tree"
+      "audit_result": "confirmed_absent_in_source_tree",
+      "upstream_tag_classification": "EMPTY_TREE",
+      "upstream_tag": "android-7.0.0_r1",
+      "upstream_commit": "8af329f2d2b54dfcfa84051d3ce1fae95f79011a",
+      "upstream_tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "upstream_evidence_url": "https://android.googlesource.com/platform/hardware/intel/common/bd_prov/+/android-7.0.0_r1/"
     },
     {
       "path": "hardware/intel/common/libmix",
@@ -3811,7 +3836,12 @@
       "default_group": true,
       "status": "ABSENT_PATH",
       "parent": "hardware/intel",
-      "audit_result": "confirmed_absent_in_source_tree"
+      "audit_result": "confirmed_absent_in_source_tree",
+      "upstream_tag_classification": "EMPTY_TREE",
+      "upstream_tag": "android-7.0.0_r1",
+      "upstream_commit": "68dc9e70b79dacddc4e0bf00af0de7f764b04eed",
+      "upstream_tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "upstream_evidence_url": "https://android.googlesource.com/platform/hardware/intel/sensors/+/android-7.0.0_r1/"
     },
     {
       "path": "hardware/invensense",
@@ -4452,7 +4482,12 @@
       "default_group": true,
       "status": "ABSENT_PATH",
       "parent": "packages",
-      "audit_result": "confirmed_absent_in_source_tree"
+      "audit_result": "confirmed_absent_in_source_tree",
+      "upstream_tag_classification": "EMPTY_TREE",
+      "upstream_tag": "android-7.0.0_r1",
+      "upstream_commit": "79731f02b7009206a01182d2cca15dfc8491da09",
+      "upstream_tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "upstream_evidence_url": "https://android.googlesource.com/platform/packages/apps/Phone/+/android-7.0.0_r1/"
     },
     {
       "path": "packages/apps/PhoneCommon",
@@ -5664,7 +5699,7 @@
     "Physical device kernel/BSP compatibility"
   ],
   "acceptance": "F0_OPEN",
-  "audit_repository_head": "221f388b6a9960bb9802a7392488539d7624826c",
+  "audit_repository_head": "2449376c54edfb3ab63ad90a755d369807014147",
   "path_presence_audit": {
     "manifest_project_count": 519,
     "confirmed_present": 498,
@@ -5932,7 +5967,27 @@
       }
     ],
     "required_default_group_missing_count": 9,
-    "nondefault_missing_count": 12
+    "nondefault_missing_count": 12,
+    "missing_default_group_project_count": 9,
+    "empty_at_upstream_tag_count": 7,
+    "unresolved_default_group_project_count": 2,
+    "unresolved_default_group_sources": [
+      {
+        "path": "external/archive-patcher",
+        "tag": "android-7.0.0_r1",
+        "tag_ref_listed": true,
+        "exact_commit_and_tree": "NOT_RESOLVED",
+        "evidence_url": "https://android.googlesource.com/platform/external/archive-patcher/%2Brefs"
+      },
+      {
+        "path": "system/nvram",
+        "tag": "android-7.0.0_r1",
+        "tag_ref_listed": true,
+        "exact_commit_and_tree": "NOT_RESOLVED",
+        "evidence_url": "https://android.googlesource.com/platform/system/nvram/%2Brefs"
+      }
+    ],
+    "missing_nondefault_project_count": 12
   },
   "root_mode_inventory": {
     "entry_count": 29,
@@ -6074,5 +6129,78 @@
     "sdk24_runtime_check": "NOT_RUN",
     "system_tests": "NOT_RUN",
     "release_gate": "BLOCKED"
+  },
+  "upstream_empty_projects": [
+    {
+      "path": "external/donuts",
+      "tag": "android-7.0.0_r1",
+      "tag_object": "376dfceb16976439c5612429924354b96d1690c1",
+      "commit": "005389fb31a67841b5de42f0d25fbfab843e208c",
+      "tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "evidence_url": "https://android.googlesource.com/platform/external/donuts/+/android-7.0.0_r1/"
+    },
+    {
+      "path": "external/lld",
+      "tag": "android-7.0.0_r1",
+      "tag_object": "a06f8de6235109fcc13c7bae02839fb55ac902fc",
+      "commit": "26c9bb3b51a7ac4bc45f73d532a03cfd9982043a",
+      "tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "evidence_url": "https://android.googlesource.com/platform/external/lld/+/android-7.0.0_r1/"
+    },
+    {
+      "path": "frameworks/opt/emoji",
+      "tag": "android-7.0.0_r1",
+      "tag_object": "63ce30c260dbcdb1ef8c1fa82a8d3880263dd28e",
+      "commit": "92eede13edbf22b501edb9aeb92366f91eab9781",
+      "tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "evidence_url": "https://android.googlesource.com/platform/frameworks/opt/emoji/+/android-7.0.0_r1/"
+    },
+    {
+      "path": "frameworks/opt/inputconnectioncommon",
+      "tag": "android-7.0.0_r1",
+      "tag_object": "b6bbea87b81eca42e64878f01a8f2eca8cbb4fe2",
+      "commit": "3baece9b20fa480da46d860acd7320fd9eee3386",
+      "tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "evidence_url": "https://android.googlesource.com/platform/frameworks/opt/inputconnectioncommon/+/android-7.0.0_r1/"
+    },
+    {
+      "path": "hardware/intel/common/bd_prov",
+      "tag": "android-7.0.0_r1",
+      "tag_object": "6b450f7de64a9a7c5f415cba079a7f7617fc00fa",
+      "commit": "8af329f2d2b54dfcfa84051d3ce1fae95f79011a",
+      "tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "evidence_url": "https://android.googlesource.com/platform/hardware/intel/common/bd_prov/+/android-7.0.0_r1/"
+    },
+    {
+      "path": "hardware/intel/sensors",
+      "tag": "android-7.0.0_r1",
+      "tag_object": "65c6533aea343ec45650af2ba24133d93d3a7ffb",
+      "commit": "68dc9e70b79dacddc4e0bf00af0de7f764b04eed",
+      "tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "evidence_url": "https://android.googlesource.com/platform/hardware/intel/sensors/+/android-7.0.0_r1/",
+      "note": "Tag tree is empty; commit message indicates prior sensor code moved to vendor/intel/robby/sensors. This does not identify or validate a compatible target BSP."
+    },
+    {
+      "path": "packages/apps/Phone",
+      "tag": "android-7.0.0_r1",
+      "tag_object": "0ed8e40fcd521c1f8fca6ca93b295d0c3712807d",
+      "commit": "79731f02b7009206a01182d2cca15dfc8491da09",
+      "tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "evidence_url": "https://android.googlesource.com/platform/packages/apps/Phone/+/android-7.0.0_r1/"
+    }
+  ],
+  "tree_traversal_audit": {
+    "source_tree": "ae67f2124074248be5b008c8dbde833ebd552087",
+    "root_directory_count": 25,
+    "all_top_level_directories_traversed": true,
+    "external_direct_child_trees": 235,
+    "external_child_trees_truncated": 0,
+    "prebuilts_direct_child_trees": 18,
+    "prebuilts_child_trees_truncated": 0,
+    "partition_method": "Recursive Git tree queries partitioned at immediate child directories whenever the root recursive response was truncated.",
+    "mode_summary_consolidated": false,
+    "all_symlink_targets_validated": false,
+    "root_manifest_linkfiles_and_copyfile_validated": true,
+    "note": "Traversal was complete and non-truncated for every immediate child subtree in external/ and prebuilts/. Mode counts and non-root symlink-target resolution have not yet been consolidated into this lock."
   }
 }
