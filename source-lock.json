@@ -5703,7 +5703,8 @@
     "Resolve and validate all 1,155 non-root symlink targets, including traversal/safety and missing-target classification.",
     "Large-object and prebuilt binary provenance, hashes, and reproducible acquisition evidence.",
     "Select a concrete NANO target device and establish kernel/BSP/DTB/DTBO/firmware/vendor-blob compatibility and provenance.",
-    "Complete SPDX/CycloneDX, NOTICE/license, and vendor/model distribution-rights inventory."
+    "Complete SPDX/CycloneDX, NOTICE/license, and vendor/model distribution-rights inventory.",
+    "Resolve the intended semantics/build-time generation for external/boringssl/arm_arch.h; same dangling target text is present in the tagged upstream tree."
   ],
   "acceptance": "F0_OPEN",
   "audit_repository_head": "55ff30c17fb1f76660bb05e35c36d2831b7e4844",
@@ -6236,7 +6237,9 @@
     "all_symlink_targets_validated": false,
     "root_manifest_linkfiles_and_copyfile_validated": true,
     "note": "Recursive census is complete: all 23 smaller root trees plus all 235 external/ and 18 prebuilts/ child trees returned non-truncated results. Full mode counts are in full_tree_mode_inventory. Symlink payload/target validation remains separate and open.",
-    "non_root_symlink_targets_pending": 1155
+    "non_root_symlink_targets_pending": 1154,
+    "non_root_symlink_targets_inspected": 1,
+    "non_root_symlink_targets_confirmed_unresolved": 1
   },
   "audit_repository_head_note": "HEAD of main inspected immediately before this evidence update. Source audit remains pinned to the specification baseline tree; this field is not the Android source revision.",
   "full_tree_mode_inventory": {
@@ -6255,7 +6258,30 @@
       "root_symlink_targets_verified": 2,
       "non_root_symlink_targets_verified": 0,
       "all_targets_validated": false,
-      "note": "All symlink entries are counted by Git mode. Only the two manifest-level root links have had their target paths and target objects verified; the remaining symlink payloads/targets have not yet been resolved."
+      "note": "All symlink entries are counted by Git mode. Only the two manifest-level root links have had their target paths and target objects verified; the remaining symlink payloads/targets have not yet been resolved.",
+      "non_root_symlink_targets_inspected": 1,
+      "non_root_symlink_targets_confirmed_resolving": 0,
+      "non_root_symlink_targets_confirmed_unresolved": 1,
+      "non_root_symlink_targets_pending": 1154,
+      "examples": [
+        {
+          "path": "external/boringssl/arm_arch.h",
+          "mode": "120000",
+          "blob_sha": "39588873a9bb2f70aff4daec0f336dbd41f0952e",
+          "link_target": "src/crypto/arm_arch.h",
+          "target_present_in_pinned_local_tree": false,
+          "target_alternative_found": "src/include/openssl/arm_arch.h",
+          "upstream_repository": "aosp-mirror-neo/platform_external_boringssl",
+          "upstream_tag": "android-7.0.0_r1",
+          "upstream_tag_object": "e05f90758fa7d0cce791840a70079cdc83fa52fe",
+          "upstream_commit": "c79be54ba3206605350204e419e4078906456da6",
+          "upstream_tree": "b69b74c4fb107ea4323318f091a3f6bc94f40e96",
+          "upstream_link_blob_sha": "39588873a9bb2f70aff4daec0f336dbd41f0952e",
+          "upstream_target_present": false,
+          "classification": "unresolved_symlink_target_also_present_in_upstream",
+          "note": "The same symlink blob and target text occur in the tagged upstream mirror. The requested target path is absent from both recursive trees; a similarly named header exists at src/include/openssl/arm_arch.h. Do not rewrite the link without resolving whether the path is generated or an upstream source defect."
+        }
+      ]
     },
     "directories": {
       "abi": {
