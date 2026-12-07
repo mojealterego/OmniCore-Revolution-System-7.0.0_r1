@@ -5800,7 +5800,139 @@
         "groups": "notdefault,tradefed",
         "default_group": false
       }
-    ]
+    ],
+    "missing_default_group_projects": [
+      {
+        "path": "external/archive-patcher",
+        "name": "platform/external/archive-patcher",
+        "groups": "pdk",
+        "default_group": true
+      },
+      {
+        "path": "external/donuts",
+        "name": "platform/external/donuts",
+        "groups": "pdk-fs",
+        "default_group": true
+      },
+      {
+        "path": "external/lld",
+        "name": "platform/external/lld",
+        "groups": "pdk-fs",
+        "default_group": true
+      },
+      {
+        "path": "frameworks/opt/emoji",
+        "name": "platform/frameworks/opt/emoji",
+        "groups": "pdk-cw-fs,pdk-fs",
+        "default_group": true
+      },
+      {
+        "path": "frameworks/opt/inputconnectioncommon",
+        "name": "platform/frameworks/opt/inputconnectioncommon",
+        "groups": "pdk-fs",
+        "default_group": true
+      },
+      {
+        "path": "hardware/intel/common/bd_prov",
+        "name": "platform/hardware/intel/common/bd_prov",
+        "groups": "intel",
+        "default_group": true
+      },
+      {
+        "path": "hardware/intel/sensors",
+        "name": "platform/hardware/intel/sensors",
+        "groups": "intel_sensors",
+        "default_group": true
+      },
+      {
+        "path": "packages/apps/Phone",
+        "name": "platform/packages/apps/Phone",
+        "groups": "pdk-fs",
+        "default_group": true
+      },
+      {
+        "path": "system/nvram",
+        "name": "platform/system/nvram",
+        "groups": "",
+        "default_group": true
+      }
+    ],
+    "missing_nondefault_projects": [
+      {
+        "path": "external/adt-infra",
+        "name": "platform/external/adt-infra",
+        "groups": "adt-infra,notdefault",
+        "default_group": false
+      },
+      {
+        "path": "external/jline",
+        "name": "platform/external/jline",
+        "groups": "notdefault,tradefed",
+        "default_group": false
+      },
+      {
+        "path": "prebuilts/eclipse-build-deps",
+        "name": "platform/prebuilts/eclipse-build-deps",
+        "groups": "notdefault,eclipse",
+        "default_group": false
+      },
+      {
+        "path": "tools/adt/idea",
+        "name": "platform/tools/adt/idea",
+        "groups": "notdefault,tools",
+        "default_group": false
+      },
+      {
+        "path": "tools/base",
+        "name": "platform/tools/base",
+        "groups": "notdefault,tools",
+        "default_group": false
+      },
+      {
+        "path": "tools/build",
+        "name": "platform/tools/build",
+        "groups": "notdefault,tools",
+        "default_group": false
+      },
+      {
+        "path": "tools/idea",
+        "name": "platform/tools/idea",
+        "groups": "notdefault,tools",
+        "default_group": false
+      },
+      {
+        "path": "tools/loganalysis",
+        "name": "platform/tools/loganalysis",
+        "groups": "notdefault,tradefed",
+        "default_group": false
+      },
+      {
+        "path": "tools/motodev",
+        "name": "platform/tools/motodev",
+        "groups": "notdefault,motodev",
+        "default_group": false
+      },
+      {
+        "path": "tools/studio/cloud",
+        "name": "platform/tools/studio/cloud",
+        "groups": "notdefault,tools",
+        "default_group": false
+      },
+      {
+        "path": "tools/swt",
+        "name": "platform/tools/swt",
+        "groups": "notdefault,tools",
+        "default_group": false
+      },
+      {
+        "path": "tools/tradefederation",
+        "name": "platform/tools/tradefederation",
+        "groups": "notdefault,tradefed",
+        "default_group": false
+      }
+    ],
+    "required_default_group_missing_count": 9,
+    "nondefault_missing_count": 12
   },
   "root_mode_inventory": {
     "entry_count": 29,
@@ -5823,7 +5955,37 @@
         "target": "build/soong/bootstrap.bash"
       }
     ],
-    "note": "Root inventory is complete. Whole-tree symlink and executable-mode inventory is not complete because recursive Git tree responses for external/ and prebuilts/ exceed API response limits and require deeper partitioning."
+    "note": "Root inventory is complete. Whole-tree symlink and executable-mode inventory is not complete because recursive Git tree responses for external/ and prebuilts/ exceed API response limits and require deeper partitioning.",
+    "manifest_link_checks": [
+      {
+        "root_path": "Android.bp",
+        "root_mode": "120000",
+        "root_blob_sha": "158258bdf146f159218e2b90f8b699c4d85b5804",
+        "target_path": "build/soong/root.bp",
+        "target_mode": "100644",
+        "target_blob_sha": "8ba1c124fcb5a3a88855aafc76e644848ef4663a",
+        "target_exists": true
+      },
+      {
+        "root_path": "bootstrap.bash",
+        "root_mode": "120000",
+        "root_blob_sha": "acc2cbdf438f9d2141f0ae424cec1d8fc4b5d97f",
+        "target_path": "build/soong/bootstrap.bash",
+        "target_mode": "100755",
+        "target_blob_sha": "62c429c546c5b4c3c8d76db8d380699d6daea438",
+        "target_exists": true
+      },
+      {
+        "root_path": "Makefile",
+        "root_mode": "100644",
+        "root_blob_sha": "6c8f7952e9cc029a8cf834762ae4fcbf9d4ab746",
+        "manifest_operation": "copyfile",
+        "target_path": "build/core/root.mk",
+        "target_mode": "100644",
+        "target_blob_sha": "6c8f7952e9cc029a8cf834762ae4fcbf9d4ab746",
+        "content_blob_identical": true
+      }
+    ]
   },
   "representative_upstream_comparisons": [
     {
