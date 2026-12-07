@@ -6239,7 +6239,10 @@
     "note": "Recursive census is complete: all 23 smaller root trees plus all 235 external/ and 18 prebuilts/ child trees returned non-truncated results. Full mode counts are in full_tree_mode_inventory. Symlink payload/target validation remains separate and open.",
     "non_root_symlink_targets_pending": 1154,
     "non_root_symlink_targets_inspected": 1,
-    "non_root_symlink_targets_confirmed_unresolved": 1
+    "non_root_symlink_targets_confirmed_unresolved": 1,
+    "recursive_responses": 276,
+    "truncated_recursive_responses": 0,
+    "all_partitioned_subtrees_nontruncated": true
   },
   "audit_repository_head_note": "HEAD of main inspected immediately before this evidence update. Source audit remains pinned to the specification baseline tree; this field is not the Android source revision.",
   "full_tree_mode_inventory": {
