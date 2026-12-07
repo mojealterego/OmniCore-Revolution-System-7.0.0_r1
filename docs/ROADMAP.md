@@ -49,3 +49,18 @@ Pozostałe 2 brakujące pozycje z grupy domyślnej — `external/archive-patcher
 **Traversal Git tree:** wszystkie 25 katalogów root zostały odczytane. Duże drzewa rozbito na poddrzewa: `external/` = 235 bezpośrednich poddrzew, `prebuilts/` = 18; wszystkie zapytania poddrzew zwróciły kompletne wyniki bez truncation. Zliczenie wszystkich trybów plików i walidacja wszystkich celów symlinków nadal pozostają do wykonania. Root `Android.bp`, `bootstrap.bash` i manifestowy `Makefile` zostały zweryfikowane osobno.
 
 F0 pozostaje OTWARTE: dwa źródła domyślne nie mają jeszcze rozstrzygniętego commitu/drzewa w tym audycie, a pełne porównanie blobów dla wszystkich projektów, walidacja symlinków, BSP i licencje nie są zamknięte. F1 nie został rozpoczęty.
+
+
+### F0 — uzupełnienie audytu manifestu i pełnego spisu trybów (2026-12-07)
+
+Przed aktualizacją dowodów potwierdzono ponownie `main` na HEAD `55ff30c17fb1f76660bb05e35c36d2831b7e4844`; repozytorium zawiera wyłącznie gałąź `main`. Historyczny commit bazowy specyfikacji pozostaje `4bd4cb29853dd0335dc1b04800bc5224f9232e31` i nie jest bieżącym HEAD repozytorium OmniCore.
+
+**Rozstrzygnięcie brakujących ścieżek default:** wszystkie 9 brakujących ścieżek z grupy domyślnej ma teraz identyfikowalny stan upstream: 7 projektów ma już zapisane konkretne commity z pustym drzewem, a dla dwóch pozostałych potwierdzono tag `android-7.0.0_r1` i puste drzewo `4b825dc642cb6eb9a060e54bf8d69288fbee4904`:
+- `external/archive-patcher`: tag object `aacb7de19e872489f288d8ea08127cfa0fa81cb0`, commit `81918d517897eb07da8eacbd03c57190c6d5edda`.
+- `system/nvram`: tag object `214884da68ffb3bff4d24149f4f6cac58963babb`, commit `c8e2b037667539ddbde0a0a782b8258964ca4fce`.
+
+Oba commity mają komunikat `Initial empty repository` i wskazują na puste drzewo Git. Referencje tagów i commitów są zapisane w `source-lock.json`. Nie należy tworzyć sztucznych katalogów ani placeholderów dla pustych projektów. Z 21 brakujących ścieżek manifestu: 9 należy do grupy default i jest pustych upstream; 12 należy do grup `notdefault`. Cały manifest nadal ma 519 projektów: 498 ścieżek istnieje w mirrorze, 21 nie występuje w drzewie mirroru, 0 pozostaje nierozstrzygniętych na poziomie obecności ścieżki.
+
+**Pełny spis trybów drzewa źródłowego:** odczytano wszystkie 25 katalogów root; 23 drzewa odczytano wprost, a `external/` (235 bezpośrednich poddrzew) i `prebuilts/` (18 poddrzew) rozbito na kompletne, nieucięte odpowiedzi. Łącznie 276 rekursywnych odpowiedzi miało `truncated=false`. W spisie wpisów typu blob: 466 917 plików `100644`, 16 438 plików wykonywalnych `100755` i 1 157 symlinków `120000` (484 512 blobów łącznie). Dwie symlinki root zostały już zweryfikowane względem celów manifestu. Pozostałe 1 155 symlinków zostały zinwentaryzowane, ale ich payloady/celów jeszcze nie zweryfikowano — to pozostaje otwartą pozycją F0. Szczegóły per katalog znajdują się w `source-lock.json`.
+
+**F0 nadal OTWARTE.** Nie zamykam etapu i nie przechodzę do F1: porównanie upstream obejmuje nadal tylko cztery reprezentatywne duże projekty, a nie wszystkie 519; nie zakończono walidacji 1 155 symlinków, proweniencji binariów/prebuilts, kwalifikacji konkretnego BSP ani pełnego spisu licencji/SPDX/CycloneDX. Baseline build, emulator boot, SDK 24 i testy systemowe pozostają `NOT RUN`. Checkbox F0 pozostaje niezaznaczony.
