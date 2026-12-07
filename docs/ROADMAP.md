@@ -1,5 +1,11 @@
 # OmniCore Revolution System Ω — Android 7.0
 
+> **Wiążący rejestr wymagań:** [OCRS-N7-SPEC-001 — pełny podział rozdziałów 01–24, wymagania, zadania i kryteria](spec/OCRS-N7-SPEC-001.md). Każdy punkt PDF jest rozpisany jako zadanie odbiorowe. Nie pomijaj pozycji ani nie zmieniaj statusu bez dowodu.
+>
+> **Stan źródła:** PDF 26 stron, rev. 1.0, 25.11.2026. Rejestr w repo zachowuje identyfikatory REQ/test/gate, architekturę, budżety, limity, ryzyka i procedury. Wymagania nie są dowodem wdrożenia.
+>
+> **Zasady:** wyłącznie `main`; bez branchy roboczych, force-push i kasowania; F0→F8 bez przeskakiwania. Każdy PASS wymaga diffu, SHA, komendy, środowiska, testu/oracle i artefaktu. Testy nie są RUN tylko dlatego, że opisano je w specyfikacji. To transformacja obrazu systemu Android, nie APK jako cel końcowy.
+
 Źródło: OCRS-N7-SPEC-001 rev. 1.0, rozdziały 01–24. Wyłącznie main. Identyfikator specyfikacji pozostaje stabilny. Wszystkie wymagania i bramki źródłowej specyfikacji pozostają obowiązujące.
 
 - [ ] F0 (P0) — REQ-N7-00: bazowy lock, main, kompletność manifestu, odchylenia blobów, symlinków, modes, prebuilts, BSP i licencji; source-lock.json.
