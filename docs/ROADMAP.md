@@ -38,3 +38,14 @@ F0 pozostaje OTWARTE. Audyt dotyczy przypiętego drzewa AOSP `4bd4cb29853dd0335d
 Zweryfikowano oba symlinki root i deklarację `copyfile` z manifestu: `Android.bp → build/soong/root.bp` (target istnieje), `bootstrap.bash → build/soong/bootstrap.bash` (target istnieje i ma tryb wykonywalny `100755`), a root `Makefile` ma identyczny blob SHA jak `build/core/root.mk`. Dowody i hashe targetów zapisano w `source-lock.json`.
 
 Z 21 brakujących ścieżek manifestu 9 należy do grupy domyślnej, a 12 ma jawne grupy `notdefault`. Brakujące pozycje nie zostały usunięte ani zastąpione. Weryfikacja root linkfile/copyfile nie zamyka jeszcze pełnego spisu symlinków w całym drzewie.
+
+
+### F0 — rozstrzygnięcie pustych projektów upstream i traversal drzew
+
+Manifest `android-7.0.0_r1` nadal zawiera 519 projektów. W spłaszczonym mirrorze 21 ścieżek nie występuje, ale nie wszystkie oznaczają brak kodu. Dla 7 brakujących ścieżek domyślnej grupy uzyskano dokładne commity/tagi AOSP i potwierdzono puste drzewo Git `4b825dc642cb6eb9a060e54bf8d69288fbee4904`: `external/donuts`, `external/lld`, `frameworks/opt/emoji`, `frameworks/opt/inputconnectioncommon`, `hardware/intel/common/bd_prov`, `hardware/intel/sensors`, `packages/apps/Phone`. Nie należy tworzyć dla nich sztucznych katalogów ani placeholderów.
+
+Pozostałe 2 brakujące pozycje z grupy domyślnej — `external/archive-patcher` i `system/nvram` — mają widoczne tagi `android-7.0.0_r1` w oficjalnym Gitiles, lecz nie uzyskano jeszcze wiarygodnego identyfikatora commitu i drzewa tagu. Pozostają nierozstrzygnięte. 12 brakujących pozycji `notdefault` jest jawnie poza domyślną grupą synchronizacji.
+
+**Traversal Git tree:** wszystkie 25 katalogów root zostały odczytane. Duże drzewa rozbito na poddrzewa: `external/` = 235 bezpośrednich poddrzew, `prebuilts/` = 18; wszystkie zapytania poddrzew zwróciły kompletne wyniki bez truncation. Zliczenie wszystkich trybów plików i walidacja wszystkich celów symlinków nadal pozostają do wykonania. Root `Android.bp`, `bootstrap.bash` i manifestowy `Makefile` zostały zweryfikowane osobno.
+
+F0 pozostaje OTWARTE: dwa źródła domyślne nie mają jeszcze rozstrzygniętego commitu/drzewa w tym audycie, a pełne porównanie blobów dla wszystkich projektów, walidacja symlinków, BSP i licencje nie są zamknięte. F1 nie został rozpoczęty.
