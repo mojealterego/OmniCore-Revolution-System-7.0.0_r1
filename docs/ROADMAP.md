@@ -31,3 +31,10 @@ F0 pozostaje OTWARTE. Audyt dotyczy przypiętego drzewa AOSP `4bd4cb29853dd0335d
 **BSP i licencje:** nie wybrano konkretnego urządzenia NANO; nie potwierdzono zgodnego kernel/BSP, DTB/DTBO, firmware ani vendor blobs. Metadane repozytorium nie wskazują licencji, a pełny spis SPDX/CycloneDX, NOTICE i praw dystrybucyjnych nie został wykonany. Nie wolno deklarować fizycznej gotowości urządzenia ani prawa do dystrybucji niezweryfikowanych binariów.
 
 **Build i testy:** baseline build, emulator boot, kontrola SDK 24 i testy systemowe pozostają NOT RUN. F0 nie przechodzi do F1; nie zmieniono checkboxa F0.
+
+
+### F0 — kontrola manifestowych linków root
+
+Zweryfikowano oba symlinki root i deklarację `copyfile` z manifestu: `Android.bp → build/soong/root.bp` (target istnieje), `bootstrap.bash → build/soong/bootstrap.bash` (target istnieje i ma tryb wykonywalny `100755`), a root `Makefile` ma identyczny blob SHA jak `build/core/root.mk`. Dowody i hashe targetów zapisano w `source-lock.json`.
+
+Z 21 brakujących ścieżek manifestu 9 należy do grupy domyślnej, a 12 ma jawne grupy `notdefault`. Brakujące pozycje nie zostały usunięte ani zastąpione. Weryfikacja root linkfile/copyfile nie zamyka jeszcze pełnego spisu symlinków w całym drzewie.
