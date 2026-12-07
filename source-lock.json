@@ -29,7 +29,7 @@
     "path": "default.xml",
     "project_count": 519
   },
-  "scope": "Manifest path-presence audit complete for all 519 projects. Tree-path presence is not equivalent to upstream blob-by-blob equivalence. Representative upstream content comparisons cover only the explicitly listed projects. Full file-mode/symlink census, all-project upstream comparison, BSP provenance and complete license inventory remain open.",
+  "scope": "Manifest path-presence audit complete for all 519 projects (498 present, 21 absent in the mirror; 0 unverified). Nine missing default-group paths are proven empty at the pinned upstream tag. Whole-tree file-mode census is complete. Non-root symlink target resolution, all-project upstream blob/mode comparison, binary provenance, BSP selection, and full license/SBOM inventory remain open. No build or system tests have been run.",
   "root_entries": [
     {
       "path": "AGENTS.md",
@@ -261,9 +261,9 @@
     }
   ],
   "counts": {
-    "PRESENT_TREE": 294,
-    "UNVERIFIED_PARENT": 218,
-    "ABSENT_PATH": 7
+    "PRESENT_TREE": 498,
+    "UNVERIFIED_PARENT": 0,
+    "ABSENT_PATH": 21
   },
   "errors": [],
   "projects": [
@@ -923,7 +923,11 @@
       "revision": "refs/tags/android-7.0.0_r1",
       "default_group": true,
       "status": "ABSENT_PATH",
-      "parent": "external"
+      "parent": "external",
+      "audit_result": "confirmed_empty_at_upstream_tag",
+      "upstream_tag_object": "aacb7de19e872489f288d8ea08127cfa0fa81cb0",
+      "upstream_commit": "81918d517897eb07da8eacbd03c57190c6d5edda",
+      "upstream_tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904"
     },
     {
       "path": "external/autotest",
@@ -5472,7 +5476,11 @@
       "revision": "refs/tags/android-7.0.0_r1",
       "default_group": true,
       "status": "ABSENT_PATH",
-      "parent": "system"
+      "parent": "system",
+      "audit_result": "confirmed_empty_at_upstream_tag",
+      "upstream_tag_object": "214884da68ffb3bff4d24149f4f6cac58963babb",
+      "upstream_commit": "c8e2b037667539ddbde0a0a782b8258964ca4fce",
+      "upstream_tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904"
     },
     {
       "path": "system/security",
@@ -5691,21 +5699,20 @@
     }
   ],
   "unverified": [
-    "Remaining parent trees",
-    "Upstream per-project resolved commits and blob/mode diffs",
-    "Recursive symlink targets and executable modes",
-    "Large objects and prebuilt binary provenance",
-    "Complete license inventory",
-    "Physical device kernel/BSP compatibility"
+    "Resolved upstream commits and blob/mode comparisons for all 519 manifest projects; only four representative projects currently have full content comparisons.",
+    "Resolve and validate all 1,155 non-root symlink targets, including traversal/safety and missing-target classification.",
+    "Large-object and prebuilt binary provenance, hashes, and reproducible acquisition evidence.",
+    "Select a concrete NANO target device and establish kernel/BSP/DTB/DTBO/firmware/vendor-blob compatibility and provenance.",
+    "Complete SPDX/CycloneDX, NOTICE/license, and vendor/model distribution-rights inventory."
   ],
   "acceptance": "F0_OPEN",
-  "audit_repository_head": "2449376c54edfb3ab63ad90a755d369807014147",
+  "audit_repository_head": "55ff30c17fb1f76660bb05e35c36d2831b7e4844",
   "path_presence_audit": {
     "manifest_project_count": 519,
     "confirmed_present": 498,
     "confirmed_absent": 21,
     "unverified": 0,
-    "method": "Recursive Git tree inspection, splitting large or truncated trees into nested subtrees; source tree is pinned by specification_baseline_sha.",
+    "method": "Recursive Git tree path-presence audit of all 519 pinned manifest projects. Every parent path was traversed; external/ (235 direct child trees) and prebuilts/ (18 direct child trees) were partitioned. Path presence does not establish blob-for-blob equality.",
     "source_tree": "ae67f2124074248be5b008c8dbde833ebd552087",
     "newly_resolved_projects": 218,
     "missing_projects": [
@@ -5969,25 +5976,32 @@
     "required_default_group_missing_count": 9,
     "nondefault_missing_count": 12,
     "missing_default_group_project_count": 9,
-    "empty_at_upstream_tag_count": 7,
-    "unresolved_default_group_project_count": 2,
-    "unresolved_default_group_sources": [
+    "empty_at_upstream_tag_count": 9,
+    "unresolved_default_group_project_count": 0,
+    "unresolved_default_group_sources": [],
+    "missing_nondefault_project_count": 12,
+    "resolved_empty_default_group_projects": [
       {
         "path": "external/archive-patcher",
         "tag": "android-7.0.0_r1",
-        "tag_ref_listed": true,
-        "exact_commit_and_tree": "NOT_RESOLVED",
-        "evidence_url": "https://android.googlesource.com/platform/external/archive-patcher/%2Brefs"
+        "tag_object": "aacb7de19e872489f288d8ea08127cfa0fa81cb0",
+        "commit": "81918d517897eb07da8eacbd03c57190c6d5edda",
+        "tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+        "evidence_url": "https://github.com/aosp-mirror-neo/platform_external_archive-patcher/commit/81918d517897eb07da8eacbd03c57190c6d5edda",
+        "tag_url": "https://github.com/aosp-mirror-neo/platform_external_archive-patcher/tree/android-7.0.0_r1",
+        "resolution": "annotated AOSP release tag resolves to a commit with the canonical empty Git tree; commit message: Initial empty repository"
       },
       {
         "path": "system/nvram",
         "tag": "android-7.0.0_r1",
-        "tag_ref_listed": true,
-        "exact_commit_and_tree": "NOT_RESOLVED",
-        "evidence_url": "https://android.googlesource.com/platform/system/nvram/%2Brefs"
+        "tag_object": "214884da68ffb3bff4d24149f4f6cac58963babb",
+        "commit": "c8e2b037667539ddbde0a0a782b8258964ca4fce",
+        "tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+        "evidence_url": "https://github.com/aosp-mirror-neo/platform_system_nvram/commit/c8e2b037667539ddbde0a0a782b8258964ca4fce",
+        "tag_url": "https://github.com/aosp-mirror-neo/platform_system_nvram/tree/android-7.0.0_r1",
+        "resolution": "annotated AOSP release tag resolves to a commit with the canonical empty Git tree; commit message: Initial empty repository"
       }
-    ],
-    "missing_nondefault_project_count": 12
+    ]
   },
   "root_mode_inventory": {
     "entry_count": 29,
@@ -6132,6 +6146,16 @@
   },
   "upstream_empty_projects": [
     {
+      "path": "external/archive-patcher",
+      "tag": "android-7.0.0_r1",
+      "tag_object": "aacb7de19e872489f288d8ea08127cfa0fa81cb0",
+      "commit": "81918d517897eb07da8eacbd03c57190c6d5edda",
+      "tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "evidence_url": "https://github.com/aosp-mirror-neo/platform_external_archive-patcher/commit/81918d517897eb07da8eacbd03c57190c6d5edda",
+      "tag_url": "https://github.com/aosp-mirror-neo/platform_external_archive-patcher/tree/android-7.0.0_r1",
+      "note": "annotated AOSP release tag resolves to a commit with the canonical empty Git tree; commit message: Initial empty repository"
+    },
+    {
       "path": "external/donuts",
       "tag": "android-7.0.0_r1",
       "tag_object": "376dfceb16976439c5612429924354b96d1690c1",
@@ -6187,6 +6211,16 @@
       "commit": "79731f02b7009206a01182d2cca15dfc8491da09",
       "tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
       "evidence_url": "https://android.googlesource.com/platform/packages/apps/Phone/+/android-7.0.0_r1/"
+    },
+    {
+      "path": "system/nvram",
+      "tag": "android-7.0.0_r1",
+      "tag_object": "214884da68ffb3bff4d24149f4f6cac58963babb",
+      "commit": "c8e2b037667539ddbde0a0a782b8258964ca4fce",
+      "tree": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "evidence_url": "https://github.com/aosp-mirror-neo/platform_system_nvram/commit/c8e2b037667539ddbde0a0a782b8258964ca4fce",
+      "tag_url": "https://github.com/aosp-mirror-neo/platform_system_nvram/tree/android-7.0.0_r1",
+      "note": "annotated AOSP release tag resolves to a commit with the canonical empty Git tree; commit message: Initial empty repository"
     }
   ],
   "tree_traversal_audit": {
@@ -6198,9 +6232,162 @@
     "prebuilts_direct_child_trees": 18,
     "prebuilts_child_trees_truncated": 0,
     "partition_method": "Recursive Git tree queries partitioned at immediate child directories whenever the root recursive response was truncated.",
-    "mode_summary_consolidated": false,
+    "mode_summary_consolidated": true,
     "all_symlink_targets_validated": false,
     "root_manifest_linkfiles_and_copyfile_validated": true,
-    "note": "Traversal was complete and non-truncated for every immediate child subtree in external/ and prebuilts/. Mode counts and non-root symlink-target resolution have not yet been consolidated into this lock."
+    "note": "Recursive census is complete: all 23 smaller root trees plus all 235 external/ and 18 prebuilts/ child trees returned non-truncated results. Full mode counts are in full_tree_mode_inventory. Symlink payload/target validation remains separate and open.",
+    "non_root_symlink_targets_pending": 1155
+  },
+  "audit_repository_head_note": "HEAD of main inspected immediately before this evidence update. Source audit remains pinned to the specification baseline tree; this field is not the Android source revision.",
+  "full_tree_mode_inventory": {
+    "source_tree": "ae67f2124074248be5b008c8dbde833ebd552087",
+    "method": "Git Trees API. All 25 top-level directories enumerated. The 23 non-partitioned root directory trees returned complete recursive responses. external/ was split into 235 direct child trees and prebuilts/ into 18 direct child trees; each child recursive response returned truncated=false.",
+    "recursive_responses": 276,
+    "truncated_recursive_responses": 0,
+    "blob_modes": {
+      "100644": 466917,
+      "100755": 16438,
+      "120000": 1157
+    },
+    "total_blob_entries": 484512,
+    "symlink_validation": {
+      "enumerated": 1157,
+      "root_symlink_targets_verified": 2,
+      "non_root_symlink_targets_verified": 0,
+      "all_targets_validated": false,
+      "note": "All symlink entries are counted by Git mode. Only the two manifest-level root links have had their target paths and target objects verified; the remaining symlink payloads/targets have not yet been resolved."
+    },
+    "directories": {
+      "abi": {
+        "regular": 19,
+        "executable": 0,
+        "symlink": 0
+      },
+      "art": {
+        "regular": 5197,
+        "executable": 99,
+        "symlink": 0
+      },
+      "bionic": {
+        "regular": 3962,
+        "executable": 31,
+        "symlink": 2
+      },
+      "bootable": {
+        "regular": 756,
+        "executable": 3,
+        "symlink": 1
+      },
+      "build": {
+        "regular": 1799,
+        "executable": 354,
+        "symlink": 6
+      },
+      "cts": {
+        "regular": 11240,
+        "executable": 252,
+        "symlink": 3
+      },
+      "dalvik": {
+        "regular": 1389,
+        "executable": 10,
+        "symlink": 0
+      },
+      "developers": {
+        "regular": 10143,
+        "executable": 743,
+        "symlink": 0
+      },
+      "development": {
+        "regular": 11555,
+        "executable": 766,
+        "symlink": 19
+      },
+      "device": {
+        "regular": 3486,
+        "executable": 428,
+        "symlink": 3
+      },
+      "docs": {
+        "regular": 511,
+        "executable": 12,
+        "symlink": 0
+      },
+      "external": {
+        "regular": 164229,
+        "executable": 7022,
+        "symlink": 277,
+        "child_trees": 235,
+        "child_trees_truncated": 0
+      },
+      "frameworks": {
+        "regular": 44195,
+        "executable": 591,
+        "symlink": 15
+      },
+      "hardware": {
+        "regular": 7660,
+        "executable": 566,
+        "symlink": 1
+      },
+      "libcore": {
+        "regular": 4263,
+        "executable": 1423,
+        "symlink": 0
+      },
+      "libnativehelper": {
+        "regular": 26,
+        "executable": 0,
+        "symlink": 0
+      },
+      "ndk": {
+        "regular": 8509,
+        "executable": 123,
+        "symlink": 40
+      },
+      "packages": {
+        "regular": 31184,
+        "executable": 392,
+        "symlink": 4
+      },
+      "pdk": {
+        "regular": 84,
+        "executable": 3,
+        "symlink": 0
+      },
+      "platform_testing": {
+        "regular": 368,
+        "executable": 2,
+        "symlink": 0
+      },
+      "prebuilts": {
+        "regular": 132718,
+        "executable": 3103,
+        "symlink": 783,
+        "child_trees": 18,
+        "child_trees_truncated": 0
+      },
+      "sdk": {
+        "regular": 2542,
+        "executable": 141,
+        "symlink": 0
+      },
+      "system": {
+        "regular": 5325,
+        "executable": 151,
+        "symlink": 1
+      },
+      "toolchain": {
+        "regular": 15569,
+        "executable": 198,
+        "symlink": 0
+      },
+      "tools": {
+        "regular": 186,
+        "executable": 25,
+        "symlink": 0
+      }
+    },
+    "note": "Per-directory totals enumerate blob entries only. Root-level AGENTS.md and Makefile add two 100644 blobs; root-level Android.bp and bootstrap.bash add two 120000 symlinks. Directory entries and any gitlink records are not included in blob-mode totals."
   }
 }
